@@ -802,5 +802,55 @@
     "sugar": 0,
     "protein": 0,
     "waterOz": 12
+  },
+  {
+    "date": "2026-11-29",
+    "time": "13:10",
+    "meal": "snack",
+    "estimated": true,
+    "items": "Green olives, 10",
+    "calories": 50,
+    "carbs": 1,
+    "fiber": 1,
+    "sugar": 0,
+    "protein": 0
+  },
+  {
+    "date": "2026-11-29",
+    "time": "13:10",
+    "meal": "snack",
+    "estimated": true,
+    "items": "Black olives, 10 large",
+    "calories": 50,
+    "carbs": 3,
+    "fiber": 1,
+    "sugar": 0,
+    "protein": 0
+  },
+  {
+    "date": "2026-11-29",
+    "time": "13:10",
+    "meal": "snack",
+    "estimated": true,
+    "items": "Banana, 1 medium",
+    "calories": 105,
+    "carbs": 27,
+    "fiber": 3,
+    "sugar": 14,
+    "protein": 1,
+    "notes": "Assumed medium (~7 in)"
+  },
+  {
+    "date": "2026-11-29",
+    "time": "13:10",
+    "meal": "snack",
+    "estimated": true,
+    "items": "Crystal Light fruit punch, 1 cup (~12 oz)",
+    "calories": 5,
+    "carbs": 0,
+    "fiber": 0,
+    "sugar": 0,
+    "protein": 0,
+    "waterOz": 12
   }
 ]
