@@ -94,5 +94,14 @@
     "moveGoal": 180,
     "flights": 0,
     "notes": "Home all day grazing on leftovers; tired after Thanksgiving, a few naps"
+  },
+  {
+    "date": "2026-11-28",
+    "steps": 3855,
+    "distance": 1.43,
+    "moveCalories": 198,
+    "moveGoal": 180,
+    "flights": 2,
+    "notes": "Home, grazing on leftovers; steady movement through the day"
   }
 ]
