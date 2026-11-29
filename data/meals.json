@@ -753,5 +753,54 @@
     "protein": 0,
     "waterOz": 36,
     "estimated": true
+  },
+  {
+    "date": "2026-11-28",
+    "meal": "snack",
+    "estimated": true,
+    "notes": "Grazing on Thanksgiving leftovers through the day",
+    "items": "Radishes, 15",
+    "calories": 15,
+    "carbs": 3,
+    "fiber": 1,
+    "sugar": 1,
+    "protein": 1
+  },
+  {
+    "date": "2026-11-28",
+    "meal": "snack",
+    "estimated": true,
+    "notes": "Grazing on Thanksgiving leftovers through the day",
+    "items": "Smoked turkey leg (leftover, ~7 oz meat with skin)",
+    "calories": 460,
+    "carbs": 0,
+    "fiber": 0,
+    "sugar": 0,
+    "protein": 56
+  },
+  {
+    "date": "2026-11-28",
+    "meal": "snack",
+    "estimated": true,
+    "notes": "Grazing on Thanksgiving leftovers through the day",
+    "items": "Turkey breast (leftover smoked), ~2 cups",
+    "calories": 380,
+    "carbs": 0,
+    "fiber": 0,
+    "sugar": 0,
+    "protein": 82
+  },
+  {
+    "date": "2026-11-28",
+    "meal": "snack",
+    "estimated": true,
+    "notes": "Grazing on Thanksgiving leftovers through the day",
+    "items": "Crystal Light, 1 glass (~12 oz)",
+    "calories": 5,
+    "carbs": 0,
+    "fiber": 0,
+    "sugar": 0,
+    "protein": 0,
+    "waterOz": 12
   }
 ]
