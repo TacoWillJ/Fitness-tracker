@@ -852,5 +852,17 @@
     "sugar": 0,
     "protein": 0,
     "waterOz": 12
+  },
+  {
+    "date": "2026-11-29",
+    "time": "13:24",
+    "meal": "lunch",
+    "items": "Turkey (leftover smoked), ~1 cup",
+    "calories": 220,
+    "carbs": 0,
+    "fiber": 0,
+    "sugar": 0,
+    "protein": 40,
+    "estimated": true
   }
 ]
