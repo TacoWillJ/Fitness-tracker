@@ -864,5 +864,43 @@
     "sugar": 0,
     "protein": 40,
     "estimated": true
+  },
+  {
+    "date": "2026-11-29",
+    "time": "20:00",
+    "meal": "dinner",
+    "estimated": true,
+    "items": "Turkey (leftover smoked), ~1 cup",
+    "calories": 220,
+    "carbs": 0,
+    "fiber": 0,
+    "sugar": 0,
+    "protein": 40
+  },
+  {
+    "date": "2026-11-29",
+    "time": "20:00",
+    "meal": "dinner",
+    "estimated": true,
+    "items": "Celery, 4 sticks, with peanut butter (~2 tbsp)",
+    "calories": 200,
+    "carbs": 9,
+    "fiber": 3,
+    "sugar": 4,
+    "protein": 7,
+    "notes": "PB amount assumed"
+  },
+  {
+    "date": "2026-11-29",
+    "time": "20:00",
+    "meal": "dinner",
+    "estimated": true,
+    "items": "Crystal Light fruit punch, 1 cup (~12 oz)",
+    "calories": 5,
+    "carbs": 0,
+    "fiber": 0,
+    "sugar": 0,
+    "protein": 0,
+    "waterOz": 12
   }
 ]
