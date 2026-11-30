@@ -902,5 +902,42 @@
     "sugar": 0,
     "protein": 0,
     "waterOz": 12
+  },
+  {
+    "date": "2026-11-30",
+    "time": "14:23",
+    "meal": "lunch",
+    "items": "Spiral ham (leftover), ~1 cup",
+    "calories": 230,
+    "carbs": 8,
+    "fiber": 0,
+    "sugar": 7,
+    "protein": 26,
+    "estimated": true
+  },
+  {
+    "date": "2026-11-30",
+    "time": "14:23",
+    "meal": "lunch",
+    "items": "Turkey (leftover smoked), ~1 cup",
+    "calories": 220,
+    "carbs": 0,
+    "fiber": 0,
+    "sugar": 0,
+    "protein": 40,
+    "estimated": true
+  },
+  {
+    "date": "2026-11-30",
+    "time": "14:23",
+    "meal": "lunch",
+    "items": "Mtn Dew Baja Blast Zero Sugar, 3 x 12 oz cans",
+    "calories": 0,
+    "carbs": 0,
+    "fiber": 0,
+    "sugar": 0,
+    "protein": 0,
+    "waterOz": 36,
+    "notes": "0 cal, 68 mg caffeine per can"
   }
 ]
