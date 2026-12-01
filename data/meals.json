@@ -1015,5 +1015,17 @@
     "sugar": 4,
     "protein": 2,
     "notes": "Assumed summer/yellow squash; portion assumed"
+  },
+  {
+    "date": "2026-12-01",
+    "time": "12:57",
+    "meal": "lunch",
+    "items": "Skipper's 4-piece fish & chips combo (with slaw)",
+    "calories": 670,
+    "carbs": 83,
+    "fiber": 4,
+    "sugar": 8,
+    "protein": 32,
+    "notes": "Published combo values (incl. chips & slaw); ~2,610 mg sodium"
   }
 ]
