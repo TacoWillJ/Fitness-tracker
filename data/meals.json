@@ -1018,7 +1018,7 @@
   },
   {
     "date": "2026-12-01",
-    "time": "12:57",
+    "time": "10:40",
     "meal": "lunch",
     "items": "Skipper's 4-piece fish & chips combo (with slaw)",
     "calories": 670,
@@ -1027,5 +1027,17 @@
     "sugar": 8,
     "protein": 32,
     "notes": "Published combo values (incl. chips & slaw); ~2,610 mg sodium"
+  },
+  {
+    "date": "2026-12-01",
+    "time": "10:40",
+    "meal": "lunch",
+    "items": "Pepsi Zero Sugar, 20 oz",
+    "calories": 0,
+    "carbs": 0,
+    "fiber": 0,
+    "sugar": 0,
+    "protein": 0,
+    "waterOz": 20
   }
 ]
