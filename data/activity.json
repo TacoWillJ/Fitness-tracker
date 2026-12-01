@@ -112,5 +112,14 @@
     "moveGoal": 180,
     "flights": 0,
     "notes": "Home rest day; one burst ~5:30-6 PM"
+  },
+  {
+    "date": "2026-11-30",
+    "steps": 5832,
+    "distance": 2.22,
+    "moveCalories": 309,
+    "moveGoal": 180,
+    "flights": 0,
+    "notes": "Walked around the mall ~2:30-5 PM while waiting; Golden Corral dinner"
   }
 ]
