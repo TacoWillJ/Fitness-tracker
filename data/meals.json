@@ -939,5 +939,81 @@
     "protein": 0,
     "waterOz": 36,
     "notes": "0 cal, 68 mg caffeine per can"
+  },
+  {
+    "date": "2026-11-30",
+    "time": "18:12",
+    "meal": "dinner",
+    "estimated": true,
+    "items": "Golden Corral: 2% milk, small glass (~8 oz)",
+    "calories": 120,
+    "carbs": 12,
+    "fiber": 0,
+    "sugar": 12,
+    "protein": 8,
+    "notes": "Golden Corral buffet"
+  },
+  {
+    "date": "2026-11-30",
+    "time": "18:12",
+    "meal": "dinner",
+    "estimated": true,
+    "items": "Golden Corral: 2 small steaks (~7 oz cooked total)",
+    "calories": 400,
+    "carbs": 0,
+    "fiber": 0,
+    "sugar": 0,
+    "protein": 58,
+    "notes": "Sirloin estimate"
+  },
+  {
+    "date": "2026-11-30",
+    "time": "18:12",
+    "meal": "dinner",
+    "estimated": true,
+    "items": "Golden Corral: ham, 1 thin slice",
+    "calories": 40,
+    "carbs": 1,
+    "fiber": 0,
+    "sugar": 1,
+    "protein": 5
+  },
+  {
+    "date": "2026-11-30",
+    "time": "18:12",
+    "meal": "dinner",
+    "estimated": true,
+    "items": "Golden Corral: saut\u00e9ed mushrooms, 5",
+    "calories": 50,
+    "carbs": 2,
+    "fiber": 1,
+    "sugar": 1,
+    "protein": 2
+  },
+  {
+    "date": "2026-11-30",
+    "time": "18:12",
+    "meal": "dinner",
+    "estimated": true,
+    "items": "Golden Corral: steamed broccoli, ~1 cup",
+    "calories": 55,
+    "carbs": 11,
+    "fiber": 5,
+    "sugar": 2,
+    "protein": 4,
+    "notes": "Portion assumed"
+  },
+  {
+    "date": "2026-11-30",
+    "time": "18:12",
+    "meal": "dinner",
+    "estimated": true,
+    "items": "Golden Corral: steamed squash, ~1 cup",
+    "calories": 35,
+    "carbs": 8,
+    "fiber": 2,
+    "sugar": 4,
+    "protein": 2,
+    "notes": "Assumed summer/yellow squash; portion assumed"
   }
 ]
