@@ -174,13 +174,13 @@
     "date": "2026-11-22",
     "time": "14:59",
     "meal": "snack",
-    "items": "Crystal Light lemonade, 1 mug (~12 oz)",
+    "items": "Crystal Light lemonade, 1 mug (~24 oz)",
     "calories": 5,
     "carbs": 0,
     "fiber": 0,
     "sugar": 0,
     "protein": 0,
-    "waterOz": 12,
+    "waterOz": 24,
     "estimated": true
   },
   {
@@ -201,13 +201,13 @@
     "date": "2026-11-22",
     "time": "22:50",
     "meal": "snack",
-    "items": "Crystal Light lemonade, 1 mug (~12 oz)",
+    "items": "Crystal Light lemonade, 1 mug (~24 oz)",
     "calories": 5,
     "carbs": 0,
     "fiber": 0,
     "sugar": 0,
     "protein": 0,
-    "waterOz": 12,
+    "waterOz": 24,
     "estimated": true
   },
   {
@@ -441,26 +441,26 @@
   {
     "date": "2026-11-25",
     "meal": "snack",
-    "items": "Crystal Light lemonade, 1 cup (~12 oz)",
+    "items": "Crystal Light lemonade, 1 cup (~24 oz)",
     "calories": 5,
     "carbs": 0,
     "fiber": 0,
     "sugar": 0,
     "protein": 0,
-    "waterOz": 12,
+    "waterOz": 24,
     "estimated": true,
     "notes": "Evening"
   },
   {
     "date": "2026-11-25",
     "meal": "snack",
-    "items": "Crystal Light lemonade, 1 cup (~12 oz)",
+    "items": "Crystal Light lemonade, 1 cup (~24 oz)",
     "calories": 5,
     "carbs": 0,
     "fiber": 0,
     "sugar": 0,
     "protein": 0,
-    "waterOz": 12,
+    "waterOz": 24,
     "estimated": true,
     "notes": "Evening"
   },
@@ -518,13 +518,13 @@
     "date": "2026-11-26",
     "time": "10:41",
     "meal": "snack",
-    "items": "Crystal Light lemonade, 1 cup (~12 oz)",
+    "items": "Crystal Light lemonade, 1 cup (~24 oz)",
     "calories": 5,
     "carbs": 0,
     "fiber": 0,
     "sugar": 0,
     "protein": 0,
-    "waterOz": 12,
+    "waterOz": 24,
     "estimated": true
   },
   {
@@ -610,13 +610,13 @@
     "time": "17:09",
     "meal": "dinner",
     "estimated": true,
-    "items": "Crystal Light lemonade, 1 mug (~12 oz)",
+    "items": "Crystal Light lemonade, 1 mug (~24 oz)",
     "calories": 5,
     "carbs": 0,
     "fiber": 0,
     "sugar": 0,
     "protein": 0,
-    "waterOz": 12
+    "waterOz": 24
   },
   {
     "date": "2026-11-26",
@@ -649,13 +649,13 @@
     "time": "19:00",
     "meal": "dinner",
     "estimated": true,
-    "items": "Crystal Light grape, 1 cup (~12 oz)",
+    "items": "Crystal Light grape, 1 cup (~24 oz)",
     "calories": 5,
     "carbs": 0,
     "fiber": 0,
     "sugar": 0,
     "protein": 0,
-    "waterOz": 12
+    "waterOz": 24
   },
   {
     "date": "2026-11-27",
@@ -795,13 +795,13 @@
     "meal": "snack",
     "estimated": true,
     "notes": "Grazing on Thanksgiving leftovers through the day",
-    "items": "Crystal Light fruit punch, 1 cup (~12 oz)",
+    "items": "Crystal Light fruit punch, 1 cup (~24 oz)",
     "calories": 5,
     "carbs": 0,
     "fiber": 0,
     "sugar": 0,
     "protein": 0,
-    "waterOz": 12
+    "waterOz": 24
   },
   {
     "date": "2026-11-29",
@@ -845,13 +845,13 @@
     "time": "13:10",
     "meal": "snack",
     "estimated": true,
-    "items": "Crystal Light fruit punch, 1 cup (~12 oz)",
+    "items": "Crystal Light fruit punch, 1 cup (~24 oz)",
     "calories": 5,
     "carbs": 0,
     "fiber": 0,
     "sugar": 0,
     "protein": 0,
-    "waterOz": 12
+    "waterOz": 24
   },
   {
     "date": "2026-11-29",
@@ -895,13 +895,13 @@
     "time": "20:00",
     "meal": "dinner",
     "estimated": true,
-    "items": "Crystal Light fruit punch, 1 cup (~12 oz)",
+    "items": "Crystal Light fruit punch, 1 cup (~24 oz)",
     "calories": 5,
     "carbs": 0,
     "fiber": 0,
     "sugar": 0,
     "protein": 0,
-    "waterOz": 12
+    "waterOz": 24
   },
   {
     "date": "2026-11-30",
@@ -1056,26 +1056,26 @@
     "date": "2026-12-01",
     "time": "20:04",
     "meal": "snack",
-    "items": "Ice water, 1 mug (~12 oz)",
+    "items": "Ice water, 1 mug (~24 oz)",
     "calories": 0,
     "carbs": 0,
     "fiber": 0,
     "sugar": 0,
     "protein": 0,
-    "waterOz": 12,
+    "waterOz": 24,
     "estimated": true
   },
   {
     "date": "2026-12-01",
     "time": "20:43",
     "meal": "snack",
-    "items": "Ice water, 1 mug (~12 oz)",
+    "items": "Ice water, 1 mug (~24 oz)",
     "calories": 0,
     "carbs": 0,
     "fiber": 0,
     "sugar": 0,
     "protein": 0,
-    "waterOz": 12,
+    "waterOz": 24,
     "estimated": true
   }
 ]

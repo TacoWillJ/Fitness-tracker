@@ -28,6 +28,8 @@ Pages site (`index.html`) reads those files and renders the log and charts.
   "after work" → ask or use his stated time); it's how we find his real time windows.
 - Water: log as `"meal": "snack"` with zero macros and `"waterOz"`. His usual
   large tumbler is ~40 oz but he packs it with ice, so count ~30 oz of water per cup.
+  His usual mug/cup holds ~24 oz (two 12 oz cans fit) — count a "mug" or "cup" of
+  Crystal Light, ice water or soda as ~24 oz. A "glass" stays ~12 oz unless he says otherwise.
 - Snacks and drinks count as meals (`"meal": "snack"`). Put context William mentions
   (hunger, mood, eating out, skipped meal, why a workout was skipped) in `notes`.
 
