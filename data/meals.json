@@ -1039,5 +1039,17 @@
     "sugar": 0,
     "protein": 0,
     "waterOz": 20
+  },
+  {
+    "date": "2026-12-01",
+    "time": "15:00",
+    "meal": "snack",
+    "items": "Spiral ham (leftover), ~1 cup",
+    "calories": 230,
+    "carbs": 8,
+    "fiber": 0,
+    "sugar": 7,
+    "protein": 26,
+    "estimated": true
   }
 ]
