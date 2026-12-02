@@ -121,5 +121,14 @@
     "moveGoal": 180,
     "flights": 0,
     "notes": "Walked around the mall ~2:30-5 PM while waiting; Golden Corral dinner"
+  },
+  {
+    "date": "2026-12-01",
+    "steps": 4404,
+    "distance": 1.63,
+    "moveCalories": 251,
+    "moveGoal": 180,
+    "flights": 0,
+    "notes": "Steady movement through the day; Skipper's run late morning"
   }
 ]
