@@ -1064,5 +1064,18 @@
     "protein": 0,
     "waterOz": 12,
     "estimated": true
+  },
+  {
+    "date": "2026-12-01",
+    "time": "20:43",
+    "meal": "snack",
+    "items": "Ice water, 1 mug (~12 oz)",
+    "calories": 0,
+    "carbs": 0,
+    "fiber": 0,
+    "sugar": 0,
+    "protein": 0,
+    "waterOz": 12,
+    "estimated": true
   }
 ]
