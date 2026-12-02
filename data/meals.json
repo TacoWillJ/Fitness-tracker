@@ -1077,5 +1077,30 @@
     "protein": 0,
     "waterOz": 24,
     "estimated": true
+  },
+  {
+    "date": "2026-12-02",
+    "time": "07:46",
+    "meal": "breakfast",
+    "items": "Turkey (leftover smoked), ~2 cups",
+    "calories": 440,
+    "carbs": 0,
+    "fiber": 0,
+    "sugar": 0,
+    "protein": 80,
+    "estimated": true
+  },
+  {
+    "date": "2026-12-02",
+    "time": "07:46",
+    "meal": "breakfast",
+    "items": "Mtn Dew Baja Blast Zero Sugar, 1 mug (2 x 12 oz cans)",
+    "calories": 0,
+    "carbs": 0,
+    "fiber": 0,
+    "sugar": 0,
+    "protein": 0,
+    "waterOz": 24,
+    "notes": "0 cal, 68 mg caffeine per can"
   }
 ]
