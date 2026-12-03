@@ -1140,5 +1140,17 @@
     "protein": 0,
     "waterOz": 24,
     "notes": "0 cal, 68 mg caffeine per can"
+  },
+  {
+    "date": "2026-12-02",
+    "time": "18:00",
+    "meal": "dinner",
+    "items": "KFC chicken tender, 1 (Original Recipe)",
+    "calories": 170,
+    "carbs": 20,
+    "fiber": 0,
+    "sugar": 0,
+    "protein": 11,
+    "notes": "Published Original Recipe Tender values (KFC's current tender)"
   }
 ]
