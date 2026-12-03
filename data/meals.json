@@ -1189,5 +1189,18 @@
     "protein": 0,
     "waterOz": 24,
     "estimated": true
+  },
+  {
+    "date": "2026-12-02",
+    "time": "19:22",
+    "meal": "dinner",
+    "items": "Cloverleaf dinner roll, 1",
+    "calories": 140,
+    "carbs": 22,
+    "fiber": 1,
+    "sugar": 3,
+    "protein": 4,
+    "estimated": true,
+    "notes": "Generic cloverleaf roll estimate"
   }
 ]
