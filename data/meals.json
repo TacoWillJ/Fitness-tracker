@@ -1176,5 +1176,18 @@
     "sugar": 3,
     "protein": 4,
     "estimated": true
+  },
+  {
+    "date": "2026-12-02",
+    "time": "19:19",
+    "meal": "dinner",
+    "items": "Ice water, 1 mug (~24 oz)",
+    "calories": 0,
+    "carbs": 0,
+    "fiber": 0,
+    "sugar": 0,
+    "protein": 0,
+    "waterOz": 24,
+    "estimated": true
   }
 ]
