@@ -1189,5 +1189,43 @@
     "protein": 0,
     "waterOz": 24,
     "estimated": true
+  },
+  {
+    "date": "2026-12-03",
+    "time": "15:23",
+    "meal": "lunch",
+    "items": "Jimmy John's J.J. Gargantuan, 8-inch French",
+    "calories": 1080,
+    "carbs": 78,
+    "fiber": 6,
+    "sugar": 5,
+    "protein": 78,
+    "notes": "Published values; ~3,900 mg sodium"
+  },
+  {
+    "date": "2026-12-03",
+    "time": "15:23",
+    "meal": "lunch",
+    "items": "Jimmy John's Regular Jimmy Chips, 1 bag",
+    "calories": 300,
+    "carbs": 33,
+    "fiber": 2,
+    "sugar": 0,
+    "protein": 3,
+    "notes": "Published full bag"
+  },
+  {
+    "date": "2026-12-03",
+    "time": "15:23",
+    "meal": "lunch",
+    "items": "Jimmy John's lemonade, regular combo (~22 oz)",
+    "calories": 270,
+    "carbs": 68,
+    "fiber": 0,
+    "sugar": 68,
+    "protein": 0,
+    "waterOz": 22,
+    "estimated": true,
+    "notes": "Minute Maid 22 oz value; no zero-sugar option available"
   }
 ]
