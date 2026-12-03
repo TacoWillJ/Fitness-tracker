@@ -1152,5 +1152,29 @@
     "sugar": 0,
     "protein": 11,
     "notes": "Published Original Recipe Tender values (KFC's current tender)"
+  },
+  {
+    "date": "2026-12-02",
+    "time": "19:19",
+    "meal": "dinner",
+    "items": "Banquet Salisbury steak with gravy, 3 steaks (family size)",
+    "calories": 570,
+    "carbs": 27,
+    "fiber": 3,
+    "sugar": 3,
+    "protein": 24,
+    "notes": "Label: 190 cal, 9 g carbs, 1 g fiber, 1 g sugar, 8 g protein, 570 mg sodium per steak"
+  },
+  {
+    "date": "2026-12-02",
+    "time": "19:19",
+    "meal": "dinner",
+    "items": "Mashed potatoes (leftover), ~1 cup",
+    "calories": 240,
+    "carbs": 35,
+    "fiber": 3,
+    "sugar": 3,
+    "protein": 4,
+    "estimated": true
   }
 ]
