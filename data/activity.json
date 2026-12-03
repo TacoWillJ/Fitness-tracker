@@ -130,5 +130,14 @@
     "moveGoal": 180,
     "flights": 0,
     "notes": "Steady movement through the day; Skipper's run late morning"
+  },
+  {
+    "date": "2026-12-02",
+    "steps": 3253,
+    "distance": 1.16,
+    "moveCalories": 141,
+    "moveGoal": 180,
+    "flights": 1,
+    "notes": "Home day, tired"
   }
 ]
