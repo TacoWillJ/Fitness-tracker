@@ -139,5 +139,14 @@
     "moveGoal": 180,
     "flights": 1,
     "notes": "WFH, full work day; tired"
+  },
+  {
+    "date": "2026-12-03",
+    "steps": 5630,
+    "distance": 1.72,
+    "moveCalories": 244,
+    "moveGoal": 180,
+    "flights": 3,
+    "notes": "Out most of the day; lunch run; steady movement 6 AM-10 PM"
   }
 ]
