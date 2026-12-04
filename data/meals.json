@@ -1253,5 +1253,44 @@
     "protein": 0,
     "waterOz": 24,
     "estimated": true
+  },
+  {
+    "date": "2026-12-04",
+    "time": "13:30",
+    "meal": "lunch",
+    "estimated": true,
+    "items": "Dick's Hamburgers (Spokane) Whammy, plain, x2",
+    "calories": 1000,
+    "carbs": 56,
+    "fiber": 2,
+    "sugar": 8,
+    "protein": 56,
+    "notes": "No published nutrition; estimated from a comparable double-patty cheeseburger, no condiments"
+  },
+  {
+    "date": "2026-12-04",
+    "time": "13:30",
+    "meal": "lunch",
+    "estimated": true,
+    "items": "Dick's Hamburgers large fries",
+    "calories": 460,
+    "carbs": 58,
+    "fiber": 5,
+    "sugar": 0,
+    "protein": 6,
+    "notes": "Hand-cut skin-on fries; estimate"
+  },
+  {
+    "date": "2026-12-04",
+    "time": "13:30",
+    "meal": "lunch",
+    "estimated": true,
+    "items": "Coke Zero, 1 quart (32 oz)",
+    "calories": 0,
+    "carbs": 0,
+    "fiber": 0,
+    "sugar": 0,
+    "protein": 0,
+    "waterOz": 32
   }
 ]
