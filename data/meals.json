@@ -73,6 +73,19 @@
   },
   {
     "date": "2026-11-21",
+    "time": "18:30",
+    "meal": "snack",
+    "items": "Kettle corn, ~40 oz cup by volume (~5 cups, ~2.5 oz)",
+    "calories": 370,
+    "carbs": 45,
+    "fiber": 4,
+    "sugar": 20,
+    "protein": 3,
+    "estimated": true,
+    "notes": "At the game; ~149 cal, 8 g sugar, 1.7 g fiber per oz"
+  },
+  {
+    "date": "2026-11-21",
     "time": "22:30",
     "meal": "dinner",
     "items": "Wendy's Dave's Double",
@@ -104,19 +117,6 @@
     "fiber": 0,
     "sugar": 0,
     "protein": 0
-  },
-  {
-    "date": "2026-11-21",
-    "time": "18:30",
-    "meal": "snack",
-    "items": "Kettle corn, ~40 oz cup by volume (~5 cups, ~2.5 oz)",
-    "calories": 370,
-    "carbs": 45,
-    "fiber": 4,
-    "sugar": 20,
-    "protein": 3,
-    "estimated": true,
-    "notes": "At the game; ~149 cal, 8 g sugar, 1.7 g fiber per oz"
   },
   {
     "date": "2026-11-22",
@@ -1253,6 +1253,32 @@
     "protein": 0,
     "waterOz": 24,
     "estimated": true
+  },
+  {
+    "date": "2026-12-04",
+    "time": "08:00",
+    "meal": "breakfast",
+    "estimated": true,
+    "items": "Dill pickle sandwich slices (Stackers-style), 5",
+    "calories": 0,
+    "carbs": 3,
+    "fiber": 0,
+    "sugar": 0,
+    "protein": 0,
+    "notes": "Assumed Vlasic Stackers kosher dill: 0 cal, ~1 g carbs, ~210 mg sodium per oz"
+  },
+  {
+    "date": "2026-12-04",
+    "time": "08:00",
+    "meal": "breakfast",
+    "estimated": true,
+    "items": "Bread & butter pickle sandwich slices (Stackers-style), 5",
+    "calories": 35,
+    "carbs": 7,
+    "fiber": 0,
+    "sugar": 7,
+    "protein": 0,
+    "notes": "Assumed Vlasic Stackers B&B: 10 cal, 2 g carbs, 2 g added sugar, 170 mg sodium per oz (~1.5 slices)"
   },
   {
     "date": "2026-12-04",
