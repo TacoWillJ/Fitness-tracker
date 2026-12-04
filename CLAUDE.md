@@ -89,6 +89,7 @@ of hash browns.
 - Grated parmesan (shaker), 2 tsp (5 g): 20 cal, 0 g carbs, 0 g sugar, 2 g protein, 100 mg sodium
 - Cottage cheese chip dip (family recipe: mostly cottage cheese + some cream cheese), 1/2 cup (estimate): ~180 cal, ~5 g carbs, 0 g fiber, ~4 g sugar, ~11 g protein
 - Banquet Salisbury steak family entree, 1 steak with gravy (128 g): 190 cal, 9 g carbs, 1 g fiber, 1 g sugar, 8 g protein, 570 mg sodium — from label
+- Land O'Frost honey turkey (4-serving pack), 9 slices (57 g): 90 cal, ~3 g carbs, 0 g fiber, 2 g sugar, 8 g protein, 560 mg sodium — from label
 - Armour pepperoni, per 16 slices (30 g): 140 cal, 1 g carbs, 0 g fiber, <1 g sugar, 6 g protein
 
 ## Schemas

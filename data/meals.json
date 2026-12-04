@@ -1227,5 +1227,31 @@
     "waterOz": 22,
     "estimated": true,
     "notes": "Minute Maid 22 oz value; no zero-sugar option available"
+  },
+  {
+    "date": "2026-12-03",
+    "time": "22:49",
+    "meal": "snack",
+    "items": "Land O'Frost honey turkey, whole pack (4 servings, ~8 oz)",
+    "calories": 360,
+    "carbs": 12,
+    "fiber": 0,
+    "sugar": 8,
+    "protein": 32,
+    "estimated": true,
+    "notes": "Label per 9 slices (57 g): 90 cal, ~3 g carbs, 2 g sugar, 8 g protein, 560 mg sodium; whole pack assumed"
+  },
+  {
+    "date": "2026-12-03",
+    "time": "22:49",
+    "meal": "snack",
+    "items": "Crystal Light lemonade, 1 mug (~24 oz)",
+    "calories": 5,
+    "carbs": 0,
+    "fiber": 0,
+    "sugar": 0,
+    "protein": 0,
+    "waterOz": 24,
+    "estimated": true
   }
 ]
