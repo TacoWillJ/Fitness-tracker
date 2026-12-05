@@ -94,6 +94,8 @@ of hash browns.
 - Land O'Frost honey turkey (4-serving pack), 9 slices (57 g): 90 cal, ~3 g carbs, 0 g fiber, 2 g sugar, 8 g protein, 560 mg sodium — from label
 - Vlasic Stackers kosher dill, 1 oz (~1.5 slices): 0 cal, ~1 g carbs, 0 g sugar, ~210 mg sodium
 - Vlasic Stackers bread & butter, 1 oz (~1.5 slices): 10 cal, 2 g carbs, 2 g sugar (added), 170 mg sodium
+- McDonald's Sausage Biscuit: 460 cal, 36 g carbs, 2 g fiber, ~2 g sugar, 11 g protein
+- McDonald's Sausage McMuffin with Egg: 480 cal, 30 g carbs, 2 g fiber, ~2 g sugar, 20 g protein
 - Armour pepperoni, per 16 slices (30 g): 140 cal, 1 g carbs, 0 g fiber, <1 g sugar, 6 g protein
 
 ## Schemas
