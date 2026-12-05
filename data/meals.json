@@ -1323,14 +1323,14 @@
     "date": "2026-12-04",
     "time": "22:00",
     "meal": "dinner",
-    "items": "Pizza Hut pepperoni & sausage pizza, half (assumed large hand-tossed, 4 slices)",
-    "calories": 1440,
-    "carbs": 140,
+    "items": "Pizza Hut pepperoni & sausage pizza, half (large Original Stuffed Crust, 4 slices)",
+    "calories": 1680,
+    "carbs": 144,
     "fiber": 8,
     "sugar": 8,
-    "protein": 64,
+    "protein": 76,
     "estimated": true,
-    "notes": "opportunity; ordered late for the house. ~300 cal pepperoni slice + sausage topping, x4"
+    "notes": "opportunity; ordered late for the house. Stuffed-crust pepperoni slice 340 cal/35 g carbs + sausage topping, x4"
   },
   {
     "date": "2026-12-04",
