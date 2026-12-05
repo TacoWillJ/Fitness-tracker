@@ -1318,5 +1318,31 @@
     "sugar": 0,
     "protein": 0,
     "waterOz": 32
+  },
+  {
+    "date": "2026-12-04",
+    "time": "22:00",
+    "meal": "dinner",
+    "items": "Pizza Hut pepperoni & sausage pizza, half (assumed large hand-tossed, 4 slices)",
+    "calories": 1440,
+    "carbs": 140,
+    "fiber": 8,
+    "sugar": 8,
+    "protein": 64,
+    "estimated": true,
+    "notes": "opportunity; ordered late for the house. ~300 cal pepperoni slice + sausage topping, x4"
+  },
+  {
+    "date": "2026-12-04",
+    "meal": "snack",
+    "items": "Crystal Light, 3 mugs (~24 oz each)",
+    "calories": 15,
+    "carbs": 0,
+    "fiber": 0,
+    "sugar": 0,
+    "protein": 0,
+    "waterOz": 72,
+    "estimated": true,
+    "notes": "Through the day"
   }
 ]
