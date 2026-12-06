@@ -1405,5 +1405,42 @@
     "waterOz": 72,
     "estimated": true,
     "notes": "Through the day"
+  },
+  {
+    "date": "2026-12-06",
+    "time": "09:00",
+    "meal": "breakfast",
+    "items": "Burger King Whopper",
+    "calories": 670,
+    "carbs": 54,
+    "fiber": 5,
+    "sugar": 12,
+    "protein": 31,
+    "notes": "Out and about"
+  },
+  {
+    "date": "2026-12-06",
+    "time": "09:00",
+    "meal": "breakfast",
+    "items": "Burger King Double Sausage, Egg & Cheese Croissan'wich x2",
+    "calories": 1786,
+    "carbs": 64,
+    "fiber": 2,
+    "sugar": 10,
+    "protein": 76,
+    "notes": "Out and about"
+  },
+  {
+    "date": "2026-12-06",
+    "meal": "snack",
+    "items": "Crystal Light grape, 3 mugs (~24 oz each)",
+    "calories": 15,
+    "carbs": 0,
+    "fiber": 0,
+    "sugar": 0,
+    "protein": 0,
+    "waterOz": 72,
+    "estimated": true,
+    "notes": "Through the day"
   }
 ]
