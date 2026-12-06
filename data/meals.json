@@ -1380,5 +1380,30 @@
     "sugar": 0,
     "protein": 0,
     "waterOz": 6
+  },
+  {
+    "date": "2026-12-05",
+    "time": "14:00",
+    "meal": "lunch",
+    "items": "McDonald's Triple Cheeseburger",
+    "calories": 520,
+    "carbs": 35,
+    "fiber": 2,
+    "sugar": 7,
+    "protein": 32,
+    "notes": ""
+  },
+  {
+    "date": "2026-12-05",
+    "meal": "snack",
+    "items": "Crystal Light lemonade, 3 mugs (~24 oz each)",
+    "calories": 15,
+    "carbs": 0,
+    "fiber": 0,
+    "sugar": 0,
+    "protein": 0,
+    "waterOz": 72,
+    "estimated": true,
+    "notes": "Through the day"
   }
 ]
