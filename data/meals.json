@@ -1442,5 +1442,30 @@
     "waterOz": 72,
     "estimated": true,
     "notes": "Through the day"
+  },
+  {
+    "date": "2026-12-06",
+    "meal": "dinner",
+    "items": "Papa Murphy's Cowboy pizza, family size, 1/2 pizza (6 slices)",
+    "calories": 2136,
+    "carbs": 186,
+    "fiber": 6,
+    "sugar": 24,
+    "protein": 96,
+    "estimated": true,
+    "notes": "Takeout pizza; second eat-out of the day"
+  },
+  {
+    "date": "2026-12-06",
+    "meal": "snack",
+    "items": "Crystal Light, 3 more mugs (~24 oz each)",
+    "calories": 15,
+    "carbs": 0,
+    "fiber": 0,
+    "sugar": 0,
+    "protein": 0,
+    "waterOz": 72,
+    "estimated": true,
+    "notes": "Evening"
   }
 ]

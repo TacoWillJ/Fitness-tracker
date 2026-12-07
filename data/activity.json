@@ -166,5 +166,14 @@
     "moveGoal": 180,
     "flights": 0,
     "notes": "Most movement late afternoon/evening"
+  },
+  {
+    "date": "2026-12-06",
+    "steps": 4381,
+    "distance": 1.13,
+    "moveCalories": 170,
+    "moveGoal": 180,
+    "flights": 2,
+    "notes": "Out in the morning"
   }
 ]
