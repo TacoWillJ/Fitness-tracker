@@ -74,6 +74,12 @@ Calorie goal William set (2026-11-24): 2,000 cal/day or under, starting point. S
 His own swap idea: on an opportunity breakfast run, get a side of scrambled eggs instead
 of hash browns.
 
+## Plan phase (started 2026-12-07)
+Discovery review done. William's plan lives in a private Claude doc ("William's Routine & Meal Plan").
+Daily rules: max one eat-out per day; breakfast out = one single sandwich (+ eggs); pizza night 2-3 slices;
+protein before leaving the house; 10-min elliptical/walk to close the Move ring. Weekly check-in on Mondays
+(first: 2026-12-14) against: 5/7 days <= 2,000 cal, 0 double eat-out days, ring 5/7, avg 4,500 steps.
+
 ## Saved foods (from labels William sent)
 - Carl Buddig ham, 2 oz pack: 90 cal, 1 g carbs, 0 g fiber, 1 g sugar, 9 g protein
 - Carl Buddig chicken, 2 oz pack: 90 cal, 2 g carbs, 0 g fiber, 1 g sugar, 9 g protein
