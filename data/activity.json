@@ -175,5 +175,13 @@
     "moveGoal": 180,
     "flights": 2,
     "notes": "Out in the morning"
+  },
+  {
+    "date": "2026-12-07",
+    "steps": 3108,
+    "distance": 0.91,
+    "moveCalories": 118,
+    "moveGoal": 180,
+    "flights": 0
   }
 ]
