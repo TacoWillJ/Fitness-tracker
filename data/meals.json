@@ -1510,25 +1510,25 @@
   {
     "date": "2026-12-08",
     "meal": "lunch",
-    "items": "Movie theater popcorn (assumed small, no butter topping)",
-    "calories": 400,
-    "carbs": 50,
-    "fiber": 8,
+    "items": "Movie theater popcorn, large (no butter topping assumed)",
+    "calories": 810,
+    "carbs": 110,
+    "fiber": 20,
     "sugar": 0,
-    "protein": 7,
+    "protein": 17,
     "estimated": true,
-    "notes": "Movies; size to confirm"
+    "notes": "Movies"
   },
   {
     "date": "2026-12-08",
     "meal": "snack",
-    "items": "Coke Zero (theater, ~24 oz)",
+    "items": "Coke Zero, large (theater, ~32 oz)",
     "calories": 0,
     "carbs": 0,
     "fiber": 0,
     "sugar": 0,
     "protein": 0,
-    "waterOz": 24,
+    "waterOz": 32,
     "estimated": true,
     "notes": "Movies"
   }
