@@ -1471,6 +1471,19 @@
   },
   {
     "date": "2026-12-07",
+    "time": "10:00",
+    "meal": "breakfast",
+    "items": "Pizza Hut medium hand-tossed Supreme pizza (assumed whole, 8 slices)",
+    "calories": 1920,
+    "carbs": 208,
+    "fiber": 16,
+    "sugar": 16,
+    "protein": 80,
+    "estimated": true,
+    "notes": "Rough day"
+  },
+  {
+    "date": "2026-12-07",
     "time": "18:00",
     "meal": "dinner",
     "items": "McDonald's Double Quarter Pounder with Cheese",
@@ -1479,20 +1492,7 @@
     "fiber": 2,
     "sugar": 10,
     "protein": 48,
-    "notes": "Rough day"
-  },
-  {
-    "date": "2026-12-07",
-    "time": "22:00",
-    "meal": "snack",
-    "items": "Pizza Hut medium hand-tossed Supreme pizza (assumed whole, 8 slices)",
-    "calories": 1920,
-    "carbs": 208,
-    "fiber": 16,
-    "sugar": 16,
-    "protein": 80,
-    "estimated": true,
-    "notes": "Second eat-out of the day; late"
+    "notes": "Second eat-out of the day"
   },
   {
     "date": "2026-12-07",
