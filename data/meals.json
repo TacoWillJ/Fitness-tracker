@@ -1510,8 +1510,8 @@
   {
     "date": "2026-12-08",
     "meal": "lunch",
-    "items": "Movie theater popcorn, large (no butter topping assumed)",
-    "calories": 810,
+    "items": "Movie theater popcorn, large, with butter topping",
+    "calories": 1070,
     "carbs": 110,
     "fiber": 20,
     "sugar": 0,
