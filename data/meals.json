@@ -1509,6 +1509,44 @@
   },
   {
     "date": "2026-12-08",
+    "time": "17:30",
+    "meal": "dinner",
+    "items": "Spaghetti, 1 helping (~2 oz dry)",
+    "calories": 200,
+    "carbs": 42,
+    "fiber": 2,
+    "sugar": 2,
+    "protein": 7,
+    "estimated": true,
+    "notes": "Home dinner; WinCo label"
+  },
+  {
+    "date": "2026-12-08",
+    "time": "17:30",
+    "meal": "dinner",
+    "items": "Prego pasta sauce, ~1 cup",
+    "calories": 140,
+    "carbs": 24,
+    "fiber": 4,
+    "sugar": 20,
+    "protein": 4,
+    "estimated": true,
+    "notes": "Label: 1/2 cup = 70 cal, 12 g carbs"
+  },
+  {
+    "date": "2026-12-08",
+    "time": "17:30",
+    "meal": "dinner",
+    "items": "WinCo Garlic Texas Toast, 2 slices",
+    "calories": 280,
+    "carbs": 30,
+    "fiber": 1,
+    "sugar": 1,
+    "protein": 6,
+    "notes": "Label"
+  },
+  {
+    "date": "2026-12-08",
     "meal": "lunch",
     "items": "Movie theater popcorn, large, with butter topping",
     "calories": 1070,
@@ -1531,5 +1569,18 @@
     "waterOz": 32,
     "estimated": true,
     "notes": "Movies"
+  },
+  {
+    "date": "2026-12-08",
+    "meal": "snack",
+    "items": "Crystal Light grape, 2 mugs (~24 oz each)",
+    "calories": 10,
+    "carbs": 0,
+    "fiber": 0,
+    "sugar": 0,
+    "protein": 0,
+    "waterOz": 48,
+    "estimated": true,
+    "notes": "With dinner"
   }
 ]

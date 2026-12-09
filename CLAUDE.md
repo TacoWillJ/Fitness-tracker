@@ -91,7 +91,7 @@ protein before leaving the house; 10-min elliptical/walk to close the Move ring.
 - Ruffles Original, 1 oz (~12 chips): 160 cal, 15 g carbs, 1 g fiber, ~0.5 g sugar, 2 g protein
 - Cottage cheese, 1 cup (generic 4%, estimate): 220 cal, 10 g carbs, 0 g fiber, 8 g sugar, 25 g protein
 - WinCo spaghetti, 2 oz dry: 200 cal, 42 g carbs, 2 g fiber, 2 g sugar, 7 g protein
-- Jar pasta sauce (Prego-style), 1/2 cup: 70 cal, 10 g carbs, 2 g fiber, 10 g sugar (4 g added), 2 g protein, 470 mg sodium
+- Prego pasta sauce (meat-flavored jar), 1/2 cup: 70 cal, 12 g carbs (from label), 2 g fiber, 10 g sugar (4 g added), 2 g protein, 470 mg sodium
 - WinCo Garlic Texas Toast, 1 slice: 140 cal, 15 g carbs, <1 g fiber, <1 g sugar, 3 g protein
 - 81% lean ground beef, 1/2 lb raw (drained, estimate): ~520 cal, 0 g carbs, ~40 g protein
 - Grated parmesan (shaker), 2 tsp (5 g): 20 cal, 0 g carbs, 0 g sugar, 2 g protein, 100 mg sodium
