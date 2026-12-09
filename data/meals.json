@@ -1547,6 +1547,19 @@
   },
   {
     "date": "2026-12-08",
+    "time": "17:30",
+    "meal": "dinner",
+    "items": "81% lean ground beef in sauce, ~1/4 lb raw (share of 1 lb batch)",
+    "calories": 260,
+    "carbs": 0,
+    "fiber": 0,
+    "sugar": 0,
+    "protein": 20,
+    "estimated": true,
+    "notes": "Mixed into the sauce"
+  },
+  {
+    "date": "2026-12-08",
     "meal": "lunch",
     "items": "Movie theater popcorn, large, with butter topping",
     "calories": 1070,
