@@ -183,5 +183,14 @@
     "moveCalories": 118,
     "moveGoal": 180,
     "flights": 0
+  },
+  {
+    "date": "2026-12-08",
+    "steps": 4304,
+    "distance": 1.63,
+    "moveCalories": 199,
+    "moveGoal": 180,
+    "flights": 1,
+    "notes": "Movies; decorating the tree in the evening"
   }
 ]
