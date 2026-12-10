@@ -1595,5 +1595,31 @@
     "waterOz": 48,
     "estimated": true,
     "notes": "With dinner"
+  },
+  {
+    "date": "2026-12-09",
+    "time": "12:00",
+    "meal": "lunch",
+    "items": "Port of Subs Classic No. 1 Italian, 12\" large, double meat",
+    "calories": 1250,
+    "carbs": 97,
+    "fiber": 5,
+    "sugar": 10,
+    "protein": 70,
+    "estimated": true,
+    "notes": "Eating out; double meat estimated (~+330 cal)"
+  },
+  {
+    "date": "2026-12-09",
+    "time": "12:00",
+    "meal": "snack",
+    "items": "Pepsi Zero Sugar, 20 oz",
+    "calories": 0,
+    "carbs": 0,
+    "fiber": 0,
+    "sugar": 0,
+    "protein": 0,
+    "waterOz": 20,
+    "notes": "With lunch"
   }
 ]
