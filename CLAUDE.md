@@ -102,6 +102,7 @@ protein before leaving the house; 10-min elliptical/walk to close the Move ring.
 - Vlasic Stackers bread & butter, 1 oz (~1.5 slices): 10 cal, 2 g carbs, 2 g sugar (added), 170 mg sodium
 - McDonald's Sausage Biscuit: 460 cal, 36 g carbs, 2 g fiber, ~2 g sugar, 11 g protein
 - McDonald's Sausage McMuffin with Egg: 480 cal, 30 g carbs, 2 g fiber, ~2 g sugar, 20 g protein
+- Costco food court hot dog with bun: 570 cal, 46 g carbs, 2 g fiber, 9 g sugar, 24 g protein
 - Armour pepperoni, per 16 slices (30 g): 140 cal, 1 g carbs, 0 g fiber, <1 g sugar, 6 g protein
 
 ## Schemas

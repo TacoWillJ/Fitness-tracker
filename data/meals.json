@@ -1646,5 +1646,31 @@
     "waterOz": 48,
     "estimated": true,
     "notes": "Evening"
+  },
+  {
+    "date": "2026-12-10",
+    "time": "11:30",
+    "meal": "lunch",
+    "items": "Costco food court hot dog with bun",
+    "calories": 570,
+    "carbs": 46,
+    "fiber": 2,
+    "sugar": 9,
+    "protein": 24,
+    "notes": "Eating out; Costco trip"
+  },
+  {
+    "date": "2026-12-10",
+    "time": "11:30",
+    "meal": "snack",
+    "items": "Coke Zero, ~20 oz (Costco food court)",
+    "calories": 0,
+    "carbs": 0,
+    "fiber": 0,
+    "sugar": 0,
+    "protein": 0,
+    "waterOz": 20,
+    "estimated": true,
+    "notes": "With lunch"
   }
 ]
