@@ -1621,5 +1621,30 @@
     "protein": 0,
     "waterOz": 20,
     "notes": "With lunch"
+  },
+  {
+    "date": "2026-12-09",
+    "meal": "dinner",
+    "items": "Grilled chicken breast from a large Port of Subs chicken sub (meat only, no bread), ~5 oz",
+    "calories": 230,
+    "carbs": 1,
+    "fiber": 0,
+    "sugar": 0,
+    "protein": 43,
+    "estimated": true,
+    "notes": "opportunity; ate only the chicken from someone else's sub"
+  },
+  {
+    "date": "2026-12-09",
+    "meal": "snack",
+    "items": "Crystal Light fruit punch, 2 mugs (~24 oz each)",
+    "calories": 10,
+    "carbs": 0,
+    "fiber": 0,
+    "sugar": 0,
+    "protein": 0,
+    "waterOz": 48,
+    "estimated": true,
+    "notes": "Evening"
   }
 ]
