@@ -103,6 +103,7 @@ protein before leaving the house; 10-min elliptical/walk to close the Move ring.
 - McDonald's Sausage Biscuit: 460 cal, 36 g carbs, 2 g fiber, ~2 g sugar, 11 g protein
 - McDonald's Sausage McMuffin with Egg: 480 cal, 30 g carbs, 2 g fiber, ~2 g sugar, 20 g protein
 - Costco food court hot dog with bun: 570 cal, 46 g carbs, 2 g fiber, 9 g sugar, 24 g protein
+- Tai Pei Ultimate Fried Rice (48 oz box = 2 bags, ~5 servings per bag), 1-1/4 cup (137 g): 260 cal, 39 g carbs, 1 g fiber, 4 g sugar (2 g added), 9 g protein, 550 mg sodium — from label
 - Armour pepperoni, per 16 slices (30 g): 140 cal, 1 g carbs, 0 g fiber, <1 g sugar, 6 g protein
 
 ## Schemas

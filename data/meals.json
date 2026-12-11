@@ -1672,5 +1672,17 @@
     "waterOz": 20,
     "estimated": true,
     "notes": "With lunch"
+  },
+  {
+    "date": "2026-12-10",
+    "time": "19:00",
+    "meal": "dinner",
+    "items": "Tai Pei Ultimate Fried Rice, 1 bag (24 oz, ~5 servings)",
+    "calories": 1300,
+    "carbs": 195,
+    "fiber": 5,
+    "sugar": 20,
+    "protein": 45,
+    "notes": "Home dinner; label: 1-1/4 cup = 260 cal, 39 g carbs"
   }
 ]
