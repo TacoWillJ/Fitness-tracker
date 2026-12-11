@@ -1684,5 +1684,19 @@
     "sugar": 20,
     "protein": 45,
     "notes": "Home dinner; label: 1-1/4 cup = 260 cal, 39 g carbs"
+  },
+  {
+    "date": "2026-12-10",
+    "time": "19:00",
+    "meal": "snack",
+    "items": "Crystal Light fruit punch, 2 mugs (~24 oz each)",
+    "calories": 10,
+    "carbs": 0,
+    "fiber": 0,
+    "sugar": 0,
+    "protein": 0,
+    "waterOz": 48,
+    "estimated": true,
+    "notes": "With dinner"
   }
 ]
