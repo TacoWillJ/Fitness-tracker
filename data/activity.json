@@ -200,5 +200,14 @@
     "moveCalories": 189,
     "moveGoal": 180,
     "flights": 1
+  },
+  {
+    "date": "2026-12-10",
+    "steps": 3926,
+    "distance": 1.2,
+    "moveCalories": 166,
+    "moveGoal": 180,
+    "flights": 1,
+    "notes": "Costco trip"
   }
 ]
