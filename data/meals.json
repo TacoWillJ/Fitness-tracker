@@ -1698,5 +1698,45 @@
     "waterOz": 48,
     "estimated": true,
     "notes": "With dinner"
+  },
+  {
+    "date": "2026-12-11",
+    "time": "11:00",
+    "meal": "snack",
+    "items": "Crystal Light fruit punch, 1 mug (~24 oz)",
+    "calories": 5,
+    "carbs": 0,
+    "fiber": 0,
+    "sugar": 0,
+    "protein": 0,
+    "waterOz": 24,
+    "estimated": true,
+    "notes": ""
+  },
+  {
+    "date": "2026-12-11",
+    "time": "14:00",
+    "meal": "lunch",
+    "items": "Wendy's Baconator (double)",
+    "calories": 960,
+    "carbs": 36,
+    "fiber": 1,
+    "sugar": 7,
+    "protein": 57,
+    "notes": "Eating out; only food today (no breakfast or dinner)"
+  },
+  {
+    "date": "2026-12-11",
+    "time": "14:00",
+    "meal": "snack",
+    "items": "Coke Zero, large (~30 oz after ice)",
+    "calories": 0,
+    "carbs": 0,
+    "fiber": 0,
+    "sugar": 0,
+    "protein": 0,
+    "waterOz": 30,
+    "estimated": true,
+    "notes": "With lunch"
   }
 ]
