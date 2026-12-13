@@ -211,6 +211,15 @@
     "notes": "Costco trip"
   },
   {
+    "date": "2026-12-11",
+    "steps": 5474,
+    "distance": 1.87,
+    "moveCalories": 258,
+    "moveGoal": 180,
+    "flights": 4,
+    "notes": "Northtown trip"
+  },
+  {
     "date": "2026-12-12",
     "steps": 3518,
     "distance": 1.27,
