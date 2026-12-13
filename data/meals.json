@@ -1738,5 +1738,56 @@
     "waterOz": 30,
     "estimated": true,
     "notes": "With lunch"
+  },
+  {
+    "date": "2026-12-12",
+    "time": "08:00",
+    "meal": "breakfast",
+    "items": "McDonald's Sausage McMuffin with Egg",
+    "calories": 480,
+    "carbs": 30,
+    "fiber": 2,
+    "sugar": 2,
+    "protein": 20,
+    "notes": "Eating out; single sandwich"
+  },
+  {
+    "date": "2026-12-12",
+    "time": "08:00",
+    "meal": "snack",
+    "items": "Diet Mountain Dew, 20 oz",
+    "calories": 0,
+    "carbs": 0,
+    "fiber": 0,
+    "sugar": 0,
+    "protein": 0,
+    "waterOz": 20,
+    "notes": "With breakfast"
+  },
+  {
+    "date": "2026-12-12",
+    "time": "21:00",
+    "meal": "dinner",
+    "items": "Hamburger Helper Tomato Basil Penne with ground beef, 1 helping (~1.5 cups prepared)",
+    "calories": 450,
+    "carbs": 47,
+    "fiber": 2,
+    "sugar": 9,
+    "protein": 30,
+    "estimated": true,
+    "notes": "Home dinner; prepared: 1 cup = 300 cal, 31 g carbs"
+  },
+  {
+    "date": "2026-12-12",
+    "time": "21:00",
+    "meal": "snack",
+    "items": "Water, large jug (64 oz)",
+    "calories": 0,
+    "carbs": 0,
+    "fiber": 0,
+    "sugar": 0,
+    "protein": 0,
+    "waterOz": 64,
+    "notes": "With dinner"
   }
 ]
