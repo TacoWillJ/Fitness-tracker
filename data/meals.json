@@ -1789,5 +1789,71 @@
     "protein": 0,
     "waterOz": 64,
     "notes": "With dinner"
+  },
+  {
+    "date": "2026-12-13",
+    "time": "11:00",
+    "meal": "lunch",
+    "items": "Leftover Hamburger Helper Tomato Basil Penne with beef, 1 helping (~1.5 cups)",
+    "calories": 450,
+    "carbs": 47,
+    "fiber": 2,
+    "sugar": 9,
+    "protein": 30,
+    "estimated": true,
+    "notes": "Leftovers"
+  },
+  {
+    "date": "2026-12-13",
+    "time": "11:00",
+    "meal": "snack",
+    "items": "Water, 2 large jugs (64 oz each)",
+    "calories": 0,
+    "carbs": 0,
+    "fiber": 0,
+    "sugar": 0,
+    "protein": 0,
+    "waterOz": 128,
+    "notes": ""
+  },
+  {
+    "date": "2026-12-13",
+    "time": "19:00",
+    "meal": "dinner",
+    "items": "Meatloaf, ~2 slices (~6 oz)",
+    "calories": 420,
+    "carbs": 12,
+    "fiber": 1,
+    "sugar": 6,
+    "protein": 30,
+    "estimated": true,
+    "notes": "Home dinner; portion assumed"
+  },
+  {
+    "date": "2026-12-13",
+    "time": "19:00",
+    "meal": "dinner",
+    "items": "Mashed potatoes, ~1 cup",
+    "calories": 240,
+    "carbs": 35,
+    "fiber": 3,
+    "sugar": 3,
+    "protein": 4,
+    "estimated": true,
+    "notes": "Portion assumed"
+  },
+  {
+    "date": "2026-12-13",
+    "time": "19:00",
+    "meal": "snack",
+    "items": "Crystal Light lemonade, 1 mug (~24 oz)",
+    "calories": 5,
+    "carbs": 0,
+    "fiber": 0,
+    "sugar": 0,
+    "protein": 0,
+    "waterOz": 24,
+    "estimated": true,
+    "notes": "With dinner"
   }
 ]
