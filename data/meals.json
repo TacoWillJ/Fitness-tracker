@@ -1855,5 +1855,45 @@
     "waterOz": 24,
     "estimated": true,
     "notes": "With dinner"
+  },
+  {
+    "date": "2026-12-14",
+    "time": "13:00",
+    "meal": "lunch",
+    "items": "Leftover meatloaf, ~2 slices (~6 oz)",
+    "calories": 420,
+    "carbs": 12,
+    "fiber": 1,
+    "sugar": 6,
+    "protein": 30,
+    "estimated": true,
+    "notes": "Leftovers; portion assumed same as last night"
+  },
+  {
+    "date": "2026-12-14",
+    "time": "13:00",
+    "meal": "lunch",
+    "items": "Leftover mashed potatoes, ~1 cup",
+    "calories": 240,
+    "carbs": 35,
+    "fiber": 3,
+    "sugar": 3,
+    "protein": 4,
+    "estimated": true,
+    "notes": "Leftovers"
+  },
+  {
+    "date": "2026-12-14",
+    "time": "13:00",
+    "meal": "snack",
+    "items": "Crystal Light, 2 mugs (~24 oz each)",
+    "calories": 10,
+    "carbs": 0,
+    "fiber": 0,
+    "sugar": 0,
+    "protein": 0,
+    "waterOz": 48,
+    "estimated": true,
+    "notes": "With lunch"
   }
 ]
