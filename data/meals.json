@@ -1947,5 +1947,45 @@
     "waterOz": 24,
     "estimated": true,
     "notes": "With dinner"
+  },
+  {
+    "date": "2026-12-15",
+    "time": "11:00",
+    "meal": "lunch",
+    "items": "Twiggy's battered fish, 1 large fillet (8-10 oz)",
+    "calories": 650,
+    "carbs": 35,
+    "fiber": 1,
+    "sugar": 1,
+    "protein": 45,
+    "estimated": true,
+    "notes": "Eating out; British-style chippy"
+  },
+  {
+    "date": "2026-12-15",
+    "time": "11:00",
+    "meal": "lunch",
+    "items": "Twiggy's chips (fries), regular portion",
+    "calories": 550,
+    "carbs": 70,
+    "fiber": 6,
+    "sugar": 1,
+    "protein": 7,
+    "estimated": true,
+    "notes": "Eating out"
+  },
+  {
+    "date": "2026-12-15",
+    "time": "11:00",
+    "meal": "snack",
+    "items": "Pepsi Zero Sugar, 2 bottles (20 oz each)",
+    "calories": 0,
+    "carbs": 0,
+    "fiber": 0,
+    "sugar": 0,
+    "protein": 0,
+    "waterOz": 40,
+    "estimated": true,
+    "notes": ""
   }
 ]
