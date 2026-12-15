@@ -1895,5 +1895,57 @@
     "waterOz": 48,
     "estimated": true,
     "notes": "With lunch"
+  },
+  {
+    "date": "2026-12-14",
+    "time": "17:30",
+    "meal": "dinner",
+    "items": "Hormel honey ham (snack tray), all ~40 slices (2.5 servings)",
+    "calories": 175,
+    "carbs": 8,
+    "fiber": 0,
+    "sugar": 8,
+    "protein": 23,
+    "notes": "Label: 16 slices = 70 cal"
+  },
+  {
+    "date": "2026-12-14",
+    "time": "17:30",
+    "meal": "dinner",
+    "items": "Hormel tray Colby Jack cheese, about half (~2.25 servings)",
+    "calories": 250,
+    "carbs": 0,
+    "fiber": 0,
+    "sugar": 0,
+    "protein": 16,
+    "estimated": true,
+    "notes": "Label: 7 slices = 110 cal"
+  },
+  {
+    "date": "2026-12-14",
+    "time": "17:30",
+    "meal": "dinner",
+    "items": "Hormel tray crackers, about half (~35 crackers, 7 servings)",
+    "calories": 560,
+    "carbs": 70,
+    "fiber": 0,
+    "sugar": 7,
+    "protein": 7,
+    "estimated": true,
+    "notes": "Label: 5 crackers = 80 cal, 10 g carbs"
+  },
+  {
+    "date": "2026-12-14",
+    "time": "17:30",
+    "meal": "snack",
+    "items": "Crystal Light, 1 mug (~24 oz)",
+    "calories": 5,
+    "carbs": 0,
+    "fiber": 0,
+    "sugar": 0,
+    "protein": 0,
+    "waterOz": 24,
+    "estimated": true,
+    "notes": "With dinner"
   }
 ]
