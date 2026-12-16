@@ -241,5 +241,14 @@
     "moveCalories": 129,
     "moveGoal": 180,
     "flights": 2
+  },
+  {
+    "date": "2026-12-15",
+    "steps": 5145,
+    "distance": 1.65,
+    "moveCalories": 240,
+    "moveGoal": 180,
+    "flights": 6,
+    "notes": "Christmas present pickup in the morning"
   }
 ]
