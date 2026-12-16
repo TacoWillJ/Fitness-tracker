@@ -2014,5 +2014,30 @@
     "waterOz": 24,
     "estimated": true,
     "notes": ""
+  },
+  {
+    "date": "2026-12-15",
+    "time": "23:30",
+    "meal": "snack",
+    "items": "Hormel smoked turkey (snack tray), all ~40 slices (2.5 servings)",
+    "calories": 125,
+    "carbs": 3,
+    "fiber": 0,
+    "sugar": 3,
+    "protein": 25,
+    "notes": "Late protein snack; skipped dinner. Label: 16 slices = 50 cal"
+  },
+  {
+    "date": "2026-12-15",
+    "time": "23:30",
+    "meal": "snack",
+    "items": "Hormel tray Colby Jack cheese, other half (~2.25 servings)",
+    "calories": 250,
+    "carbs": 0,
+    "fiber": 0,
+    "sugar": 0,
+    "protein": 16,
+    "estimated": true,
+    "notes": "No crackers"
   }
 ]
