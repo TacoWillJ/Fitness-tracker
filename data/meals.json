@@ -1987,5 +1987,32 @@
     "waterOz": 40,
     "estimated": true,
     "notes": ""
+  },
+  {
+    "date": "2026-12-15",
+    "time": "19:00",
+    "meal": "snack",
+    "items": "Water, large jug (64 oz)",
+    "calories": 0,
+    "carbs": 0,
+    "fiber": 0,
+    "sugar": 0,
+    "protein": 0,
+    "waterOz": 64,
+    "notes": "No dinner logged"
+  },
+  {
+    "date": "2026-12-15",
+    "time": "22:15",
+    "meal": "snack",
+    "items": "Crystal Light, 1 mug (~24 oz)",
+    "calories": 5,
+    "carbs": 0,
+    "fiber": 0,
+    "sugar": 0,
+    "protein": 0,
+    "waterOz": 24,
+    "estimated": true,
+    "notes": ""
   }
 ]
