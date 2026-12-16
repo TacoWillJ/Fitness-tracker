@@ -2039,5 +2039,31 @@
     "protein": 16,
     "estimated": true,
     "notes": "No crackers"
+  },
+  {
+    "date": "2026-12-16",
+    "time": "11:00",
+    "meal": "lunch",
+    "items": "Port of Subs peppered pastrami & Swiss, 8\" medium, white bread, double meat",
+    "calories": 720,
+    "carbs": 63,
+    "fiber": 3,
+    "sugar": 6,
+    "protein": 58,
+    "estimated": true,
+    "notes": "Eating out; base ~600 + extra pastrami portion ~120"
+  },
+  {
+    "date": "2026-12-16",
+    "time": "11:00",
+    "meal": "snack",
+    "items": "Mtn Dew Baja Blast Zero Sugar, 2 bottles (20 oz each)",
+    "calories": 0,
+    "carbs": 0,
+    "fiber": 0,
+    "sugar": 0,
+    "protein": 0,
+    "waterOz": 40,
+    "notes": "With lunch"
   }
 ]
