@@ -2065,5 +2065,17 @@
     "protein": 0,
     "waterOz": 40,
     "notes": "With lunch"
+  },
+  {
+    "date": "2026-12-16",
+    "time": "18:45",
+    "meal": "dinner",
+    "items": "Chicken taquitos (frozen, green box), 10",
+    "calories": 720,
+    "carbs": 80,
+    "fiber": 8,
+    "sugar": 0,
+    "protein": 22,
+    "notes": "Home dinner; label: 5 taquitos = 360 cal, 40 g carbs, 4 g fiber"
   }
 ]
