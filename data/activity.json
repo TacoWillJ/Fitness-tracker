@@ -250,5 +250,13 @@
     "moveGoal": 180,
     "flights": 6,
     "notes": "Christmas present pickup in the morning"
+  },
+  {
+    "date": "2026-12-16",
+    "steps": 4058,
+    "distance": 1.31,
+    "moveCalories": 192,
+    "moveGoal": 180,
+    "flights": 2
   }
 ]
