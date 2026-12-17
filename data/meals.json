@@ -2077,5 +2077,18 @@
     "sugar": 0,
     "protein": 22,
     "notes": "Home dinner; label: 5 taquitos = 360 cal, 40 g carbs, 4 g fiber"
+  },
+  {
+    "date": "2026-12-17",
+    "time": "10:50",
+    "meal": "snack",
+    "items": "Mtn Dew Zero Sugar, 12 oz can",
+    "calories": 0,
+    "carbs": 0,
+    "fiber": 0,
+    "sugar": 0,
+    "protein": 0,
+    "waterOz": 12,
+    "notes": ""
   }
 ]
