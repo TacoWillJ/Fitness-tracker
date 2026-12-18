@@ -2128,5 +2128,17 @@
     "sugar": 0,
     "protein": 38,
     "notes": "opportunity; picked up for someone else, uneaten (assumed Popeyes)"
+  },
+  {
+    "date": "2026-12-18",
+    "time": "11:30",
+    "meal": "lunch",
+    "items": "Arby's Half Pound Roast Beef sandwich",
+    "calories": 610,
+    "carbs": 38,
+    "fiber": 2,
+    "sugar": 5,
+    "protein": 48,
+    "notes": "Eating out; assumed plain roast beef (not Beef 'n Cheddar)"
   }
 ]
