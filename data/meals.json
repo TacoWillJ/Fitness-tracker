@@ -2116,5 +2116,17 @@
     "waterOz": 30,
     "estimated": true,
     "notes": "With lunch"
+  },
+  {
+    "date": "2026-12-17",
+    "time": "19:45",
+    "meal": "dinner",
+    "items": "Popeyes classic chicken tenders, 3 pieces",
+    "calories": 445,
+    "carbs": 29,
+    "fiber": 2,
+    "sugar": 0,
+    "protein": 38,
+    "notes": "opportunity; picked up for someone else, uneaten (assumed Popeyes)"
   }
 ]
