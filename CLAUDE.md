@@ -107,6 +107,7 @@ protein before leaving the house; 10-min elliptical/walk to close the Move ring.
 - Hamburger Helper Tomato Basil Penne, prepared with ground beef, 1 cup: ~300 cal, 31 g carbs, 1 g fiber, 6 g sugar, 20 g protein
 - Hormel snack tray (ham/turkey/cheddar/Colby Jack/crackers), per label: smoked turkey 16 slices (56 g) 50 cal, 1 g carbs, 10 g protein; honey ham 16 slices 70 cal, 3 g carbs (3 g sugar), 9 g protein; cheddar 7 slices (30 g) 120 cal, 1 g carbs, 7 g protein; Colby Jack 7 slices 110 cal, 0 g carbs, 7 g protein; crackers 5 (16 g) 80 cal, 10 g carbs, 0 g fiber, 1 g sugar, 1 g protein. Meats 2.5 servings, cheeses ~4.5, crackers ~14 per tray
 - Chicken taquitos (frozen, green box, 20 per box), 5 taquitos (140 g): 360 cal, 40 g carbs, 4 g fiber, 0 g sugar, 11 g protein, 266 mg sodium — from label
+- Popeyes chicken leg (classic or spicy), 1 piece: 160 cal, 5 g carbs, 1 g fiber, 0 g sugar, 14 g protein
 - Armour pepperoni, per 16 slices (30 g): 140 cal, 1 g carbs, 0 g fiber, <1 g sugar, 6 g protein
 
 ## Schemas

@@ -2090,5 +2090,17 @@
     "protein": 0,
     "waterOz": 12,
     "notes": ""
+  },
+  {
+    "date": "2026-12-17",
+    "time": "12:00",
+    "meal": "lunch",
+    "items": "Popeyes chicken legs, 3 pieces",
+    "calories": 480,
+    "carbs": 15,
+    "fiber": 3,
+    "sugar": 0,
+    "protein": 42,
+    "notes": "Eating out; first time at Popeyes; no sides mentioned"
   }
 ]
