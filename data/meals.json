@@ -2102,5 +2102,19 @@
     "sugar": 0,
     "protein": 42,
     "notes": "Eating out; first time at Popeyes; no sides mentioned"
+  },
+  {
+    "date": "2026-12-17",
+    "time": "12:00",
+    "meal": "snack",
+    "items": "Coke Zero (Popeyes, ~20 oz after ice)",
+    "calories": 0,
+    "carbs": 0,
+    "fiber": 0,
+    "sugar": 0,
+    "protein": 0,
+    "waterOz": 20,
+    "estimated": true,
+    "notes": "With lunch"
   }
 ]
