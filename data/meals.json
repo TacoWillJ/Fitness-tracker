@@ -2107,13 +2107,13 @@
     "date": "2026-12-17",
     "time": "12:00",
     "meal": "snack",
-    "items": "Coke Zero (Popeyes, ~20 oz after ice)",
+    "items": "Coke Zero, large (Popeyes, ~30 oz after ice)",
     "calories": 0,
     "carbs": 0,
     "fiber": 0,
     "sugar": 0,
     "protein": 0,
-    "waterOz": 20,
+    "waterOz": 30,
     "estimated": true,
     "notes": "With lunch"
   }
