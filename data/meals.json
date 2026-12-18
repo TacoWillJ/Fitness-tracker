@@ -2145,14 +2145,13 @@
     "date": "2026-12-18",
     "time": "11:30",
     "meal": "snack",
-    "items": "Coke Zero (~20 oz)",
+    "items": "Coke Zero, 20 oz bottle",
     "calories": 0,
     "carbs": 0,
     "fiber": 0,
     "sugar": 0,
     "protein": 0,
     "waterOz": 20,
-    "estimated": true,
     "notes": "With lunch"
   }
 ]
