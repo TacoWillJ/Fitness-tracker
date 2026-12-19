@@ -2159,39 +2159,39 @@
     "time": "18:15",
     "meal": "dinner",
     "estimated": true,
-    "items": "Fried chicken breast, 1 (assumed KFC Original Recipe)",
+    "items": "KFC fried chicken breast, 1 (KFC Original Recipe)",
     "calories": 390,
     "carbs": 11,
     "fiber": 2,
     "sugar": 0,
     "protein": 39,
-    "notes": "opportunity; someone else's uneaten meal; restaurant to confirm"
+    "notes": "opportunity; someone else's uneaten meal"
   },
   {
     "date": "2026-12-18",
     "time": "18:15",
     "meal": "dinner",
     "estimated": true,
-    "items": "Mashed potatoes with gravy, small/individual",
+    "items": "KFC mashed potatoes with gravy, small/individual",
     "calories": 130,
     "carbs": 19,
     "fiber": 1,
     "sugar": 1,
     "protein": 3,
-    "notes": "opportunity"
+    "notes": "opportunity; someone else's uneaten meal"
   },
   {
     "date": "2026-12-18",
     "time": "18:15",
     "meal": "dinner",
     "estimated": true,
-    "items": "Coleslaw, small/individual",
+    "items": "KFC coleslaw, small/individual",
     "calories": 170,
     "carbs": 14,
     "fiber": 2,
     "sugar": 10,
     "protein": 1,
-    "notes": "opportunity"
+    "notes": "opportunity; someone else's uneaten meal"
   },
   {
     "date": "2026-12-18",
