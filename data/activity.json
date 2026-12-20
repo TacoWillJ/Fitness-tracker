@@ -275,5 +275,14 @@
     "moveCalories": 161,
     "moveGoal": 180,
     "flights": 4
+  },
+  {
+    "date": "2026-12-19",
+    "steps": 4910,
+    "distance": 1.76,
+    "moveCalories": 249,
+    "moveGoal": 180,
+    "flights": 2,
+    "notes": "Hockey game"
   }
 ]
