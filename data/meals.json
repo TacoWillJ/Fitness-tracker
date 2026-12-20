@@ -2223,14 +2223,14 @@
     "date": "2026-12-19",
     "time": "21:45",
     "meal": "dinner",
-    "items": "Port of Subs Classic No. 1 Italian, small (5\")",
-    "calories": 400,
-    "carbs": 40,
-    "fiber": 2,
-    "sugar": 4,
-    "protein": 20,
+    "items": "Port of Subs Classic No. 1 Italian, half of a 12\" large",
+    "calories": 460,
+    "carbs": 48,
+    "fiber": 3,
+    "sugar": 5,
+    "protein": 25,
     "estimated": true,
-    "notes": "Eating out; scaled from the 12\" (920 cal)"
+    "notes": "Eating out; half of the 12\" (920 cal)"
   },
   {
     "date": "2026-12-19",
