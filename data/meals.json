@@ -2243,5 +2243,53 @@
     "protein": 0,
     "waterOz": 40,
     "notes": "Hockey game; no game food"
+  },
+  {
+    "date": "2026-12-20",
+    "meal": "breakfast",
+    "estimated": true,
+    "items": "Golden Corral omelet: ham, cheese, mushroom, black olive (~3 eggs)",
+    "calories": 420,
+    "carbs": 5,
+    "fiber": 1,
+    "sugar": 2,
+    "protein": 30,
+    "notes": "Eating out; breakfast with friends"
+  },
+  {
+    "date": "2026-12-20",
+    "meal": "breakfast",
+    "estimated": true,
+    "items": "Golden Corral carved ham, 1 slice (~3 oz)",
+    "calories": 120,
+    "carbs": 3,
+    "fiber": 0,
+    "sugar": 2,
+    "protein": 15,
+    "notes": ""
+  },
+  {
+    "date": "2026-12-20",
+    "meal": "breakfast",
+    "estimated": true,
+    "items": "Golden Corral scrambled eggs, 1 serving (~2 eggs)",
+    "calories": 180,
+    "carbs": 2,
+    "fiber": 0,
+    "sugar": 1,
+    "protein": 12,
+    "notes": ""
+  },
+  {
+    "date": "2026-12-20",
+    "meal": "breakfast",
+    "estimated": true,
+    "items": "Milk, 2 small cartons (~8 oz each, 2% assumed)",
+    "calories": 240,
+    "carbs": 24,
+    "fiber": 0,
+    "sugar": 24,
+    "protein": 16,
+    "notes": ""
   }
 ]
