@@ -267,5 +267,13 @@
     "moveGoal": 180,
     "flights": 0,
     "notes": "Out driving most of the day"
+  },
+  {
+    "date": "2026-12-18",
+    "steps": 3646,
+    "distance": 1.1,
+    "moveCalories": 161,
+    "moveGoal": 180,
+    "flights": 4
   }
 ]

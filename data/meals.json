@@ -2206,5 +2206,42 @@
     "waterOz": 24,
     "estimated": true,
     "notes": "With dinner"
+  },
+  {
+    "date": "2026-12-19",
+    "time": "11:00",
+    "meal": "lunch",
+    "items": "Carl Buddig chicken, 2 packs (2 oz each)",
+    "calories": 180,
+    "carbs": 4,
+    "fiber": 0,
+    "sugar": 2,
+    "protein": 18,
+    "notes": "Protein before leaving for the game"
+  },
+  {
+    "date": "2026-12-19",
+    "time": "21:45",
+    "meal": "dinner",
+    "items": "Port of Subs Classic No. 1 Italian, small (5\")",
+    "calories": 400,
+    "carbs": 40,
+    "fiber": 2,
+    "sugar": 4,
+    "protein": 20,
+    "estimated": true,
+    "notes": "Eating out; scaled from the 12\" (920 cal)"
+  },
+  {
+    "date": "2026-12-19",
+    "meal": "snack",
+    "items": "Coke Zero, 2 bottles (20 oz each)",
+    "calories": 0,
+    "carbs": 0,
+    "fiber": 0,
+    "sugar": 0,
+    "protein": 0,
+    "waterOz": 40,
+    "notes": "Hockey game; no game food"
   }
 ]
