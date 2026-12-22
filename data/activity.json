@@ -293,5 +293,13 @@
     "moveGoal": 180,
     "flights": 3,
     "notes": "30-min walk after breakfast with friends"
+  },
+  {
+    "date": "2026-12-21",
+    "steps": 3673,
+    "distance": 1.32,
+    "moveCalories": 170,
+    "moveGoal": 180,
+    "flights": 2
   }
 ]
