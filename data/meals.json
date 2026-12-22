@@ -2316,5 +2316,31 @@
     "waterOz": 120,
     "estimated": true,
     "notes": "Through the day"
+  },
+  {
+    "date": "2026-12-21",
+    "time": "12:00",
+    "meal": "lunch",
+    "items": "JJ's Tap & Smokehouse meat sampler (~12 oz smoked meats with BBQ sauce)",
+    "calories": 1000,
+    "carbs": 15,
+    "fiber": 0,
+    "sugar": 12,
+    "protein": 75,
+    "estimated": true,
+    "notes": "Eating out; work lunch; only food today; sides not mentioned"
+  },
+  {
+    "date": "2026-12-21",
+    "meal": "snack",
+    "items": "Crystal Light, 5 mugs (~24 oz each)",
+    "calories": 25,
+    "carbs": 0,
+    "fiber": 0,
+    "sugar": 0,
+    "protein": 0,
+    "waterOz": 120,
+    "estimated": true,
+    "notes": "Through the day"
   }
 ]
