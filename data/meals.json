@@ -2321,14 +2321,14 @@
     "date": "2026-12-21",
     "time": "12:00",
     "meal": "lunch",
-    "items": "JJ's Tap & Smokehouse meat sampler (~12 oz smoked meats with BBQ sauce)",
-    "calories": 1000,
-    "carbs": 15,
+    "items": "JJ's Tap & Smokehouse meat sampler: turkey, ribs, brisket, tri-tip, pulled pork (~3 oz each, no sauce)",
+    "calories": 1050,
+    "carbs": 2,
     "fiber": 0,
-    "sugar": 12,
-    "protein": 75,
+    "sugar": 1,
+    "protein": 95,
     "estimated": true,
-    "notes": "Eating out; work lunch; only food today; sides not mentioned"
+    "notes": "Eating out; work lunch; only food today; no sides or sauce"
   },
   {
     "date": "2026-12-21",
