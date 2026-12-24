@@ -2460,5 +2460,32 @@
     "sugar": 2,
     "protein": 7,
     "notes": "Eating out; assumed second bowl was soup"
+  },
+  {
+    "date": "2026-12-23",
+    "time": "20:45",
+    "meal": "dinner",
+    "items": "Little smokies, 1 serving (~6 links, 2 oz)",
+    "calories": 170,
+    "carbs": 1,
+    "fiber": 0,
+    "sugar": 1,
+    "protein": 6,
+    "estimated": true,
+    "notes": "Home; finished the pack"
+  },
+  {
+    "date": "2026-12-23",
+    "time": "20:45",
+    "meal": "snack",
+    "items": "Crystal Light fruit punch, 1 mug (~24 oz)",
+    "calories": 5,
+    "carbs": 0,
+    "fiber": 0,
+    "sugar": 0,
+    "protein": 0,
+    "waterOz": 24,
+    "estimated": true,
+    "notes": ""
   }
 ]
