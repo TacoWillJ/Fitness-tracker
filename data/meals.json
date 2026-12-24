@@ -2448,5 +2448,17 @@
     "waterOz": 24,
     "estimated": true,
     "notes": "With lunch"
+  },
+  {
+    "date": "2026-12-23",
+    "time": "14:30",
+    "meal": "lunch",
+    "items": "Olive Garden Zuppa Toscana, second bowl",
+    "calories": 220,
+    "carbs": 15,
+    "fiber": 2,
+    "sugar": 2,
+    "protein": 7,
+    "notes": "Eating out; assumed second bowl was soup"
   }
 ]
