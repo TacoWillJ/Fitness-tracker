@@ -2409,5 +2409,44 @@
     "protein": 0,
     "estimated": true,
     "notes": ""
+  },
+  {
+    "date": "2026-12-23",
+    "time": "14:30",
+    "meal": "lunch",
+    "items": "Olive Garden Zuppa Toscana, 1 bowl",
+    "calories": 220,
+    "carbs": 15,
+    "fiber": 2,
+    "sugar": 2,
+    "protein": 7,
+    "notes": "Eating out"
+  },
+  {
+    "date": "2026-12-23",
+    "time": "14:30",
+    "meal": "lunch",
+    "items": "Olive Garden Famous House Salad with dressing, 1 serving",
+    "calories": 275,
+    "carbs": 22,
+    "fiber": 3,
+    "sugar": 6,
+    "protein": 5,
+    "estimated": true,
+    "notes": "1/6 of the jumbo bowl's numbers; refills/breadsticks not mentioned"
+  },
+  {
+    "date": "2026-12-23",
+    "time": "14:30",
+    "meal": "snack",
+    "items": "Water, 2 glasses (~12 oz each)",
+    "calories": 0,
+    "carbs": 0,
+    "fiber": 0,
+    "sugar": 0,
+    "protein": 0,
+    "waterOz": 24,
+    "estimated": true,
+    "notes": "With lunch"
   }
 ]
