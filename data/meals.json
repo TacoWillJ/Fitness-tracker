@@ -2412,6 +2412,33 @@
   },
   {
     "date": "2026-12-23",
+    "time": "07:00",
+    "meal": "breakfast",
+    "items": "Tomato Street chicken parmesan, 1 piece, no cheese (breaded chicken breast with marinara, leftover)",
+    "calories": 400,
+    "carbs": 20,
+    "fiber": 1,
+    "sugar": 4,
+    "protein": 35,
+    "estimated": true,
+    "notes": "opportunity; someone else's leftover"
+  },
+  {
+    "date": "2026-12-23",
+    "time": "07:00",
+    "meal": "snack",
+    "items": "Crystal Light lemonade, 1 mug (~24 oz)",
+    "calories": 5,
+    "carbs": 0,
+    "fiber": 0,
+    "sugar": 0,
+    "protein": 0,
+    "waterOz": 24,
+    "estimated": true,
+    "notes": ""
+  },
+  {
+    "date": "2026-12-23",
     "time": "14:30",
     "meal": "lunch",
     "items": "Olive Garden Zuppa Toscana, 1 bowl",
