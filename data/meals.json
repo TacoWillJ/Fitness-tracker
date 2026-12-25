@@ -1432,6 +1432,7 @@
   },
   {
     "date": "2026-12-06",
+    "time": "18:00",
     "meal": "dinner",
     "items": "Papa Murphy's Cowboy pizza, family size, 1/2 pizza (6 slices)",
     "calories": 2136,
@@ -1440,8 +1441,7 @@
     "sugar": 24,
     "protein": 96,
     "estimated": true,
-    "notes": "Takeout pizza; second eat-out of the day",
-    "time": "18:00"
+    "notes": "Takeout pizza; second eat-out of the day"
   },
   {
     "date": "2026-12-06",
@@ -2517,7 +2517,8 @@
   },
   {
     "date": "2026-12-24",
-    "meal": "dinner",
+    "time": "15:00",
+    "meal": "lunch",
     "estimated": true,
     "items": "Dick's Hamburgers (Spokane) Whammy, plain, x2",
     "calories": 1000,
@@ -2529,7 +2530,8 @@
   },
   {
     "date": "2026-12-24",
-    "meal": "dinner",
+    "time": "15:00",
+    "meal": "lunch",
     "estimated": true,
     "items": "Dick's Hamburgers fries",
     "calories": 460,
