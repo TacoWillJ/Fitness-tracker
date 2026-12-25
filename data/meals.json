@@ -2514,5 +2514,42 @@
     "waterOz": 24,
     "estimated": true,
     "notes": ""
+  },
+  {
+    "date": "2026-12-24",
+    "meal": "dinner",
+    "estimated": true,
+    "items": "Dick's Hamburgers (Spokane) Whammy, plain, x2",
+    "calories": 1000,
+    "carbs": 56,
+    "fiber": 2,
+    "sugar": 8,
+    "protein": 56,
+    "notes": "Eating out; Christmas Eve tradition; same estimate as 12-04"
+  },
+  {
+    "date": "2026-12-24",
+    "meal": "dinner",
+    "estimated": true,
+    "items": "Dick's Hamburgers fries",
+    "calories": 460,
+    "carbs": 58,
+    "fiber": 5,
+    "sugar": 0,
+    "protein": 6,
+    "notes": "Same estimate as 12-04"
+  },
+  {
+    "date": "2026-12-24",
+    "meal": "snack",
+    "estimated": true,
+    "items": "Crystal Light fruit punch, 3 mugs (~24 oz each)",
+    "calories": 15,
+    "carbs": 0,
+    "fiber": 0,
+    "sugar": 0,
+    "protein": 0,
+    "waterOz": 72,
+    "notes": ""
   }
 ]
