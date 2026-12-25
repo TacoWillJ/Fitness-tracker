@@ -301,5 +301,14 @@
     "moveCalories": 170,
     "moveGoal": 180,
     "flights": 2
+  },
+  {
+    "date": "2026-12-23",
+    "steps": 8312,
+    "distance": 2.89,
+    "moveCalories": 422,
+    "moveGoal": 180,
+    "flights": 5,
+    "notes": "Shopping for stocking stuffers"
   }
 ]
