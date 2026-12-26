@@ -81,3 +81,10 @@ button { cursor: pointer; margin-top: 10px; }
 .totals { font-size: 0.82rem; color: var(--muted); margin: -2px 0 6px; }
 .totals .under { color: #2e9d5b; font-weight: 600; white-space: nowrap; }
 .totals .over { color: #d9822b; font-weight: 600; white-space: nowrap; }
+
+.plan-week { margin-top: 12px; }
+.plan-label { font-size: 0.85rem; font-weight: 600; margin-bottom: 6px; }
+.plan-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.plan-box { border: 1px solid var(--border); border-radius: 8px; padding: 8px 6px; font-size: 0.8rem; text-align: center; }
+.plan-box.next { border-color: var(--accent); }
+.plan-box.done { background: var(--accent-soft); color: var(--accent); font-weight: 600; }

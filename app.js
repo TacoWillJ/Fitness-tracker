@@ -51,6 +51,24 @@
     ? `Last entry: ${fmtDate(allDates[allDates.length - 1])}`
     : "No entries yet. Tell Claude what you did or ate to get started.";
 
+  // ---------- workout plan checklist ----------
+  // A session is checked off when a workout entry carries its number in "session".
+  let plan = null;
+  try { const r = await fetch(`data/plan.json?v=${Date.now()}`); if (r.ok) plan = await r.json(); } catch {}
+  if (plan && (plan.sessions || []).length) {
+    const done = new Set(workouts.map((w) => w.session).filter(Boolean));
+    const next = plan.sessions.find((s) => !done.has(s.session));
+    const count = plan.sessions.filter((s) => done.has(s.session)).length;
+    document.getElementById("plan-title").textContent = `${plan.name}: ${count} of ${plan.sessions.length} done`;
+    document.getElementById("plan-moves").textContent = (plan.moves || []).join(" · ");
+    document.getElementById("plan").innerHTML = [...new Set(plan.sessions.map((s) => s.week))].map((wk) => {
+      const list = plan.sessions.filter((s) => s.week === wk);
+      return `<div class="plan-week"><div class="plan-label">Week ${esc(wk)}: ${esc(list[0].target)}</div><div class="plan-row">${list.map((s) =>
+        `<div class="plan-box${done.has(s.session) ? " done" : s === next ? " next" : ""}">${done.has(s.session) ? "✓ " : ""}${esc(fmtDate(s.date))}${s === next ? `<span class="note"> next</span>` : ""}</div>`).join("")}</div></div>`;
+    }).join("");
+    document.getElementById("plan-section").hidden = false;
+  }
+
   // ---------- SVG charts ----------
   const W = 420, H = 200, P = { l: 40, r: 10, t: 12, b: 28 };
 

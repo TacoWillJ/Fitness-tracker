@@ -80,6 +80,19 @@ Daily rules: max one eat-out per day; breakfast out = one single sandwich (+ egg
 protein before leaving the house; 10-min elliptical/walk to close the Move ring. Weekly check-in on Mondays
 (first: 2026-12-14) against: 5/7 days <= 2,000 cal, 0 double eat-out days, ring 5/7, avg 4,500 steps.
 
+## Strength starter (Mon 2026-12-28 to Fri 2027-01-22)
+William's next step on top of the calorie goal and Move ring: ~10 min of strength, 3 days a week
+(Mon/Wed/Fri), 12 sessions. Closing the ring stays the daily goal. Schedule is in `data/plan.json`.
+- Warm up: march in place or easy elliptical, 2 min. Then rounds of Sit-to-Stand (sturdy chair),
+  Wall Push-up, Standing Knee Lift (holding a counter, reps per side). Rest 1 min between rounds.
+- Week 1: 2 rounds of 8. Week 2: 2x10. Week 3: 3x8. Week 4: 3x10 (Countertop Push-up optional).
+- A missed day slides to the next day; a rough week gets repeated (move the later dates in `plan.json`).
+  Each set should end with 2-3 reps left. Skip any move that hurts. Don't lower the calorie goal during this.
+- Logging: when he says he did it ("did my workout"), add a `data/workouts.json` entry with the actual
+  date, `"session": <next undone number>`, the exercises above with that session's rounds/reps unless he
+  says otherwise, and the warm-up as cardio. `session` is what checks the box on the site.
+- Monday check-in: also count sessions done (target 3/3). After session 12, review and plan the next step.
+
 ## Saved foods (from labels William sent)
 - Carl Buddig ham, 2 oz pack: 90 cal, 1 g carbs, 0 g fiber, 1 g sugar, 9 g protein
 - Carl Buddig chicken, 2 oz pack: 90 cal, 2 g carbs, 0 g fiber, 1 g sugar, 9 g protein
