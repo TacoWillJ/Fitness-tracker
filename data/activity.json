@@ -320,6 +320,15 @@
     "notes": "Shopping for stocking stuffers"
   },
   {
+    "date": "2026-12-24",
+    "steps": 4281,
+    "distance": 1.51,
+    "moveCalories": 215,
+    "moveGoal": 180,
+    "flights": 5,
+    "notes": "Christmas Eve"
+  },
+  {
     "date": "2026-12-25",
     "steps": 4527,
     "distance": 1.56,
