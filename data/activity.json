@@ -318,5 +318,14 @@
     "moveGoal": 180,
     "flights": 5,
     "notes": "Shopping for stocking stuffers"
+  },
+  {
+    "date": "2026-12-25",
+    "steps": 4527,
+    "distance": 1.56,
+    "moveCalories": 190,
+    "moveGoal": 180,
+    "flights": 4,
+    "notes": "Christmas; cooking from 5 AM, evening walk to close ring"
   }
 ]
