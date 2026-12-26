@@ -2553,5 +2553,90 @@
     "protein": 0,
     "waterOz": 72,
     "notes": ""
+  },
+  {
+    "date": "2026-12-25",
+    "meal": "dinner",
+    "estimated": true,
+    "items": "Turkey, 1 helping (~1 cup)",
+    "calories": 250,
+    "carbs": 0,
+    "fiber": 0,
+    "sugar": 0,
+    "protein": 40,
+    "notes": "Christmas dinner at home"
+  },
+  {
+    "date": "2026-12-25",
+    "meal": "dinner",
+    "estimated": true,
+    "items": "Spiral ham, 2 helpings (~2 cups)",
+    "calories": 460,
+    "carbs": 16,
+    "fiber": 0,
+    "sugar": 14,
+    "protein": 52,
+    "notes": "Christmas dinner"
+  },
+  {
+    "date": "2026-12-25",
+    "meal": "dinner",
+    "estimated": true,
+    "items": "Potatoes, ~1 cup (mashed)",
+    "calories": 240,
+    "carbs": 35,
+    "fiber": 3,
+    "sugar": 3,
+    "protein": 4,
+    "notes": "Christmas dinner"
+  },
+  {
+    "date": "2026-12-25",
+    "meal": "dinner",
+    "estimated": true,
+    "items": "Stuffing, ~1 cup",
+    "calories": 350,
+    "carbs": 43,
+    "fiber": 3,
+    "sugar": 4,
+    "protein": 6,
+    "notes": "Christmas dinner"
+  },
+  {
+    "date": "2026-12-25",
+    "meal": "dinner",
+    "estimated": true,
+    "items": "Fruit salad with whipped topping, ~1 cup",
+    "calories": 150,
+    "carbs": 26,
+    "fiber": 2,
+    "sugar": 20,
+    "protein": 1,
+    "notes": "Christmas dinner"
+  },
+  {
+    "date": "2026-12-25",
+    "meal": "dinner",
+    "estimated": true,
+    "items": "Black olives, ~1/2 can",
+    "calories": 60,
+    "carbs": 4,
+    "fiber": 2,
+    "sugar": 0,
+    "protein": 1,
+    "notes": "Christmas dinner"
+  },
+  {
+    "date": "2026-12-25",
+    "meal": "snack",
+    "estimated": true,
+    "items": "Crystal Light raspberry iced tea, 3 mugs (~24 oz each)",
+    "calories": 15,
+    "carbs": 0,
+    "fiber": 0,
+    "sugar": 0,
+    "protein": 0,
+    "waterOz": 72,
+    "notes": ""
   }
 ]
