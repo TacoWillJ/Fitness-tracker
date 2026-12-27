@@ -2710,12 +2710,12 @@
     "time": "16:00",
     "meal": "snack",
     "estimated": true,
-    "items": "Cheese ball, ~2 oz (amount assumed)",
-    "calories": 200,
-    "carbs": 3,
+    "items": "Cheese ball, enough to top 8 crackers (~1.3 oz)",
+    "calories": 130,
+    "carbs": 2,
     "fiber": 0,
     "sugar": 1,
-    "protein": 6,
+    "protein": 4,
     "notes": ""
   },
   {
