@@ -2864,5 +2864,58 @@
     "protein": 0,
     "waterOz": 24,
     "notes": ""
+  },
+  {
+    "date": "2026-12-28",
+    "time": "10:00",
+    "meal": "breakfast",
+    "estimated": true,
+    "items": "Leftover spiral ham, 1 serving (~1 cup)",
+    "calories": 230,
+    "carbs": 8,
+    "fiber": 0,
+    "sugar": 7,
+    "protein": 26,
+    "notes": "After strength session 1"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "10:00",
+    "meal": "breakfast",
+    "estimated": true,
+    "items": "Corn, ~1/2 cup",
+    "calories": 70,
+    "carbs": 15,
+    "fiber": 2,
+    "sugar": 4,
+    "protein": 2,
+    "notes": ""
+  },
+  {
+    "date": "2026-12-28",
+    "time": "10:00",
+    "meal": "breakfast",
+    "estimated": true,
+    "items": "Fruit salad with whipped topping, ~1 cup",
+    "calories": 150,
+    "carbs": 26,
+    "fiber": 2,
+    "sugar": 20,
+    "protein": 1,
+    "notes": "Christmas leftovers"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "10:00",
+    "meal": "snack",
+    "estimated": true,
+    "items": "Crystal Light, 1 mug (~24 oz)",
+    "calories": 5,
+    "carbs": 0,
+    "fiber": 0,
+    "sugar": 0,
+    "protein": 0,
+    "waterOz": 24,
+    "notes": ""
   }
 ]
