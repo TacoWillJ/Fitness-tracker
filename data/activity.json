@@ -336,5 +336,13 @@
     "moveGoal": 180,
     "flights": 4,
     "notes": "Christmas; cooking from 5 AM, evening walk to close ring"
+  },
+  {
+    "date": "2026-12-26",
+    "steps": 3541,
+    "distance": 1.33,
+    "moveCalories": 191,
+    "moveGoal": 180,
+    "flights": 1
   }
 ]
