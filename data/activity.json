@@ -344,5 +344,14 @@
     "moveCalories": 191,
     "moveGoal": 180,
     "flights": 1
+  },
+  {
+    "date": "2026-12-27",
+    "steps": 5156,
+    "distance": 1.95,
+    "moveCalories": 246,
+    "moveGoal": 180,
+    "flights": 2,
+    "notes": "Took down the Christmas tree"
   }
 ]
