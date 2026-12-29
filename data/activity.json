@@ -353,5 +353,13 @@
     "moveGoal": 180,
     "flights": 2,
     "notes": "Took down the Christmas tree"
+  },
+  {
+    "date": "2026-12-28",
+    "steps": 3564,
+    "distance": 1.4,
+    "moveCalories": 209,
+    "moveGoal": 180,
+    "flights": 4
   }
 ]
