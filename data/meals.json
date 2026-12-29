@@ -2917,5 +2917,31 @@
     "protein": 0,
     "waterOz": 24,
     "notes": ""
+  },
+  {
+    "date": "2026-12-28",
+    "time": "19:00",
+    "meal": "dinner",
+    "estimated": true,
+    "items": "Ruffles Original chips, ~2 servings (2 oz)",
+    "calories": 320,
+    "carbs": 30,
+    "fiber": 2,
+    "sugar": 1,
+    "protein": 4,
+    "notes": "Chips and dip for dinner"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "19:00",
+    "meal": "dinner",
+    "estimated": true,
+    "items": "Cottage cheese chip dip (family recipe), ~1 cup (2 servings)",
+    "calories": 360,
+    "carbs": 10,
+    "fiber": 0,
+    "sugar": 8,
+    "protein": 22,
+    "notes": ""
   }
 ]
