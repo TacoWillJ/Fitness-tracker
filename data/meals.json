@@ -2943,5 +2943,19 @@
     "sugar": 8,
     "protein": 22,
     "notes": ""
+  },
+  {
+    "date": "2026-12-28",
+    "time": "21:45",
+    "meal": "snack",
+    "estimated": true,
+    "items": "Crystal Light, 1 mug (~24 oz)",
+    "calories": 5,
+    "carbs": 0,
+    "fiber": 0,
+    "sugar": 0,
+    "protein": 0,
+    "waterOz": 24,
+    "notes": ""
   }
 ]
