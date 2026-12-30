@@ -361,5 +361,13 @@
     "moveCalories": 209,
     "moveGoal": 180,
     "flights": 4
+  },
+  {
+    "date": "2026-12-29",
+    "steps": 4052,
+    "distance": 1.56,
+    "moveCalories": 195,
+    "moveGoal": 180,
+    "flights": 1
   }
 ]
