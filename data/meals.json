@@ -3051,5 +3051,31 @@
     "protein": 0,
     "waterOz": 24,
     "notes": ""
+  },
+  {
+    "date": "2026-12-30",
+    "time": "09:00",
+    "meal": "breakfast",
+    "estimated": true,
+    "items": "Leftover smoked turkey, 1 serving (~4 oz)",
+    "calories": 200,
+    "carbs": 0,
+    "fiber": 0,
+    "sugar": 0,
+    "protein": 32,
+    "notes": "After strength session 2"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "09:00",
+    "meal": "breakfast",
+    "estimated": true,
+    "items": "Broccoli cheddar soup, ~1 cup",
+    "calories": 250,
+    "carbs": 15,
+    "fiber": 2,
+    "sugar": 5,
+    "protein": 10,
+    "notes": ""
   }
 ]
