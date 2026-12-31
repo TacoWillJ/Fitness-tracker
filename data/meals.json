@@ -3130,5 +3130,31 @@
     "protein": 0,
     "waterOz": 24,
     "notes": ""
+  },
+  {
+    "date": "2026-12-31",
+    "time": "08:00",
+    "meal": "breakfast",
+    "items": "McDonald's Sausage McMuffin with Egg",
+    "calories": 480,
+    "carbs": 30,
+    "fiber": 2,
+    "sugar": 2,
+    "protein": 20,
+    "notes": "Eating out; single sandwich"
+  },
+  {
+    "date": "2026-12-31",
+    "time": "08:00",
+    "meal": "breakfast",
+    "estimated": true,
+    "items": "McDonald's 1% low-fat milk jug (8 oz)",
+    "calories": 100,
+    "carbs": 12,
+    "fiber": 0,
+    "sugar": 12,
+    "protein": 8,
+    "waterOz": 8,
+    "notes": ""
   }
 ]
