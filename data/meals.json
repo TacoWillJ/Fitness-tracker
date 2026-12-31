@@ -3104,5 +3104,31 @@
     "sugar": 1,
     "protein": 0,
     "notes": ""
+  },
+  {
+    "date": "2026-12-30",
+    "time": "19:45",
+    "meal": "dinner",
+    "items": "Burger King Triple Whopper",
+    "calories": 1170,
+    "carbs": 56,
+    "fiber": 3,
+    "sugar": 13,
+    "protein": 72,
+    "notes": "Eating out"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "19:45",
+    "meal": "snack",
+    "estimated": true,
+    "items": "Crystal Light, 1 mug (~24 oz)",
+    "calories": 5,
+    "carbs": 0,
+    "fiber": 0,
+    "sugar": 0,
+    "protein": 0,
+    "waterOz": 24,
+    "notes": ""
   }
 ]
