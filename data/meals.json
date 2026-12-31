@@ -3091,5 +3091,18 @@
     "protein": 0,
     "waterOz": 24,
     "notes": ""
+  },
+  {
+    "date": "2026-12-30",
+    "time": "17:00",
+    "meal": "snack",
+    "estimated": true,
+    "items": "Radishes, 10",
+    "calories": 10,
+    "carbs": 2,
+    "fiber": 1,
+    "sugar": 1,
+    "protein": 0,
+    "notes": ""
   }
 ]
