@@ -3109,12 +3109,12 @@
     "date": "2026-12-30",
     "time": "19:45",
     "meal": "dinner",
-    "items": "Burger King Triple Whopper",
-    "calories": 1170,
-    "carbs": 56,
+    "items": "Burger King Triple Whopper with cheese",
+    "calories": 1250,
+    "carbs": 52,
     "fiber": 3,
     "sugar": 13,
-    "protein": 72,
+    "protein": 73,
     "notes": "Eating out"
   },
   {
