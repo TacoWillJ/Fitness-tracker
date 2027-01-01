@@ -3156,5 +3156,57 @@
     "protein": 8,
     "waterOz": 8,
     "notes": ""
+  },
+  {
+    "date": "2026-12-31",
+    "time": "11:00",
+    "meal": "snack",
+    "estimated": true,
+    "items": "Movie theater popcorn (size to confirm; medium, no butter assumed)",
+    "calories": 600,
+    "carbs": 80,
+    "fiber": 14,
+    "sugar": 0,
+    "protein": 12,
+    "notes": "Movies; eating out"
+  },
+  {
+    "date": "2026-12-31",
+    "time": "11:00",
+    "meal": "snack",
+    "estimated": true,
+    "items": "Coke Zero (theater, ~32 oz)",
+    "calories": 0,
+    "carbs": 0,
+    "fiber": 0,
+    "sugar": 0,
+    "protein": 0,
+    "waterOz": 32,
+    "notes": "Movies"
+  },
+  {
+    "date": "2026-12-31",
+    "time": "17:30",
+    "meal": "dinner",
+    "items": "Olive Garden Zuppa Toscana, 2 bowls",
+    "calories": 440,
+    "carbs": 30,
+    "fiber": 4,
+    "sugar": 4,
+    "protein": 14,
+    "notes": "Eating out; same order as 12-23"
+  },
+  {
+    "date": "2026-12-31",
+    "time": "17:30",
+    "meal": "dinner",
+    "estimated": true,
+    "items": "Olive Garden Famous House Salad with dressing, 1 serving",
+    "calories": 275,
+    "carbs": 22,
+    "fiber": 3,
+    "sugar": 6,
+    "protein": 5,
+    "notes": "Same order as 12-23"
   }
 ]
