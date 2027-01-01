@@ -94,5 +94,53 @@
       }
     ],
     "notes": "Strength starter session 2"
+  },
+  {
+    "date": "2027-01-01",
+    "time": "14:00",
+    "session": 3,
+    "exercises": [
+      {
+        "name": "Sit-to-Stand",
+        "sets": [
+          {
+            "reps": 8
+          },
+          {
+            "reps": 8
+          }
+        ]
+      },
+      {
+        "name": "Wall Push-up",
+        "sets": [
+          {
+            "reps": 8
+          },
+          {
+            "reps": 8
+          }
+        ]
+      },
+      {
+        "name": "Standing Knee Lift",
+        "sets": [
+          {
+            "reps": 8
+          },
+          {
+            "reps": 8
+          }
+        ],
+        "note": "each side"
+      }
+    ],
+    "cardio": [
+      {
+        "name": "March in Place",
+        "minutes": 2
+      }
+    ],
+    "notes": "Strength starter session 3; week 1 complete"
   }
 ]
