@@ -3235,5 +3235,18 @@
     "protein": 0,
     "waterOz": 24,
     "notes": ""
+  },
+  {
+    "date": "2027-01-01",
+    "time": "14:30",
+    "meal": "lunch",
+    "estimated": true,
+    "items": "Leftover turkey white meat, 1 serving (~4 oz)",
+    "calories": 180,
+    "carbs": 0,
+    "fiber": 0,
+    "sugar": 0,
+    "protein": 34,
+    "notes": "After strength session 3"
   }
 ]
