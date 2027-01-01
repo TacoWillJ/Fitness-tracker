@@ -377,5 +377,14 @@
     "moveCalories": 220,
     "moveGoal": 180,
     "flights": 5
+  },
+  {
+    "date": "2026-12-31",
+    "steps": 3980,
+    "distance": 1.56,
+    "moveCalories": 219,
+    "moveGoal": 180,
+    "flights": 6,
+    "notes": "New Year's Eve; movies"
   }
 ]
