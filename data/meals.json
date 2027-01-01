@@ -3208,5 +3208,32 @@
     "sugar": 6,
     "protein": 5,
     "notes": "Same order as 12-23"
+  },
+  {
+    "date": "2027-01-01",
+    "time": "07:00",
+    "meal": "breakfast",
+    "estimated": true,
+    "items": "Scrambled eggs, 3 (cooked with a little butter)",
+    "calories": 270,
+    "carbs": 2,
+    "fiber": 0,
+    "sugar": 1,
+    "protein": 19,
+    "notes": "Home"
+  },
+  {
+    "date": "2027-01-01",
+    "time": "13:30",
+    "meal": "snack",
+    "estimated": true,
+    "items": "Crystal Light, 1 mug (~24 oz)",
+    "calories": 5,
+    "carbs": 0,
+    "fiber": 0,
+    "sugar": 0,
+    "protein": 0,
+    "waterOz": 24,
+    "notes": ""
   }
 ]
