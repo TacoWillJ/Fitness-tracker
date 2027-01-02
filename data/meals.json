@@ -3248,5 +3248,18 @@
     "sugar": 0,
     "protein": 34,
     "notes": "After strength session 3"
+  },
+  {
+    "date": "2027-01-01",
+    "time": "16:00",
+    "meal": "snack",
+    "estimated": true,
+    "items": "Leftover mashed potatoes, ~1 cup",
+    "calories": 240,
+    "carbs": 35,
+    "fiber": 3,
+    "sugar": 3,
+    "protein": 4,
+    "notes": "Christmas leftovers"
   }
 ]
