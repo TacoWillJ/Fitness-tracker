@@ -3261,5 +3261,32 @@
     "sugar": 3,
     "protein": 4,
     "notes": "Christmas leftovers"
+  },
+  {
+    "date": "2027-01-01",
+    "time": "20:15",
+    "meal": "dinner",
+    "estimated": true,
+    "items": "Cottage cheese, 2 servings (~1 cup)",
+    "calories": 220,
+    "carbs": 10,
+    "fiber": 0,
+    "sugar": 8,
+    "protein": 25,
+    "notes": "Home"
+  },
+  {
+    "date": "2027-01-01",
+    "time": "20:15",
+    "meal": "snack",
+    "estimated": true,
+    "items": "Crystal Light, 1 mug (~24 oz)",
+    "calories": 5,
+    "carbs": 0,
+    "fiber": 0,
+    "sugar": 0,
+    "protein": 0,
+    "waterOz": 24,
+    "notes": ""
   }
 ]
