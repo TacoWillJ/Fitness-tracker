@@ -386,5 +386,14 @@
     "moveGoal": 180,
     "flights": 6,
     "notes": "New Year's Eve; movies"
+  },
+  {
+    "date": "2027-01-01",
+    "steps": 4138,
+    "distance": 1.58,
+    "moveCalories": 219,
+    "moveGoal": 180,
+    "flights": 1,
+    "notes": "New Year's Day; Walmart trip"
   }
 ]
